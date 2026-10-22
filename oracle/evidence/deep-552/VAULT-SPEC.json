@@ -15,7 +15,8 @@
  "aggregate_ok": [],
  "data_inputs": [],
  "root_files": {
-  "README.md": "oracle/evidence/deep-552/VAULT-README.md"
+  "README.md": "oracle/evidence/deep-552/VAULT-README.md",
+  "REPLAY-CERT.md": "oracle/evidence/deep-552/REPLAY-CERT.md"
  },
  "vault_dirs": {},
  "remote": "https://github.com/jaredwilder/erdos552-a39-vault.git",

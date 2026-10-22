@@ -12,8 +12,12 @@
   "sha256": "3f15b9fbc8d59cfe6c19b6b6510887758c9f18d2a02f55fa6607e7923e3a6348"
  },
  {
+  "path": "REPLAY-CERT.md",
+  "sha256": "02019e219b9518ec08641907203482aeba4a4b466d5d509047bb99e8eb4dc3b3"
+ },
+ {
   "path": "oracle/evidence/deep-552/VAULT-SPEC.json",
-  "sha256": "e972d2b23d3f3aea80f1cdecf555c6ff46ae4771ba74c212669fccb616af6b12"
+  "sha256": "ffaff9df1180eff3c6c417eef2d945b848782add5082d855b2b77250bd185ade"
  },
  {
   "path": "oracle/evidence/deep-552/box_receipts/cubes/c000.check",
