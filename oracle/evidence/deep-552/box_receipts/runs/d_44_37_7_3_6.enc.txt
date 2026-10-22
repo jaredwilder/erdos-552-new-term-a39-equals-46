@@ -1,0 +1,1 @@
+m=3 free_outside=0 N=44 n=37 k=7 D=7 vars=174064 clauses=1229801 mmin=3

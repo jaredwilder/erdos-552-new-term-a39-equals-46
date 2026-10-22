@@ -1,0 +1,2934 @@
+[
+ {
+  "path": ".gitattributes",
+  "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
+ },
+ {
+  "path": "DATA-MANIFEST.json",
+  "sha256": "5a573d87228477eee526bac0d49a214ae87d8b0e813a7b6239106f0b467e8a9d"
+ },
+ {
+  "path": "README.md",
+  "sha256": "3f15b9fbc8d59cfe6c19b6b6510887758c9f18d2a02f55fa6607e7923e3a6348"
+ },
+ {
+  "path": "oracle/evidence/deep-552/VAULT-SPEC.json",
+  "sha256": "e972d2b23d3f3aea80f1cdecf555c6ff46ae4771ba74c212669fccb616af6b12"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c000.check",
+  "sha256": "0e0fd3136c30dcd47b6527a0d9ac035ef34a989f824e2532e6ecb8e8dcba5eb4"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c000.log",
+  "sha256": "3925b40257fee3f3c6abd88321f365fe7e849f1b22f771eb0ce2eab45e2becb7"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c001.check",
+  "sha256": "5e1447977d79e2d37f05b1111100d8f24ed0b62ea42f5e545e1e60fb1eac2c9f"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c001.log",
+  "sha256": "045969484fcb927362902c94def9599cb8c6f6f132b276385f09f8a2f0105756"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c002.check",
+  "sha256": "e83c0da5e8ecf2e8cfcce64b94ec0cd801d0f1005a7c3c39b7d0ba655c2c9a4a"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c002.log",
+  "sha256": "77812d5cafcf9eb4aaad80ef3ee02dd1c252b98dae214b1c33ae25ef63a2937a"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c003.check",
+  "sha256": "dc8a10eccf744d04acfbe7ad60c28a5bccfefc93688a0f58d3c3b69e3d59a880"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c003.log",
+  "sha256": "ff403b47aa5b2ffa201fc2b8dc9f52a70cc9fb807db8c66d29611e00a59105ad"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c004.check",
+  "sha256": "4313d159a1015e56ddaa479b6b757e8ca0e9467fbb4f8b768a2ae97a91b1a406"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c004.log",
+  "sha256": "c53bd517d7602ac0150b16cfb6fb9abd863270cceb866c901cfd8621aeb1bcae"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c005.check",
+  "sha256": "35dcd27a41837d812564db60657644275aa52a19d46f43380db58116b917876f"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c005.log",
+  "sha256": "b42e0a6b6ce11fe371614b0d37b0eae035e8f62df7a60acd03aa6e4472db45bf"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c006.check",
+  "sha256": "614a38359ff62e1b3745ae3f4acb7860050df8b0b72b8d8dc3473d1ad00dd925"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c006.log",
+  "sha256": "a992c6b2c6727879f90ce3c7d31a6a293439ffc05c19a4e6adc54af81ab2dacf"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c007.check",
+  "sha256": "432ff7043975fdfc354b13d38ebf34098adb7341a48e75f0c62b3d23475eb1fa"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c007.log",
+  "sha256": "b3565234dd9879596a8592f149e2bed217a2af0ddcacafee9b4632c49b388390"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c008.check",
+  "sha256": "9427d538fe908ba137ad10f378c26b8eb5cc845b5969169fe4cbe69bc50af39e"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c008.log",
+  "sha256": "77812d5cafcf9eb4aaad80ef3ee02dd1c252b98dae214b1c33ae25ef63a2937a"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c009.check",
+  "sha256": "a70841dc584f3661f61e08a1a92e6815a52ce47f3a554bddbcfae6324b411944"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c009.log",
+  "sha256": "cf46bb9bff7f169783669663dbcc42462682ee4215e60109d2133db036e906ba"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c010.check",
+  "sha256": "01306474d3767b9cdbf994c447f7129b3b79a3af2f6575a0ce34a5d4e1b3db89"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c010.log",
+  "sha256": "81aac48c31dff4b71dd7db208b775c921b3cbd2efd4dd97f38b180addb0e8606"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c011.check",
+  "sha256": "6efda59a143eeda58e34ba1c526d6e92f4c41502dcb8ed9067371e759c8a4131"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c011.log",
+  "sha256": "6f22dd5ca91f2d3909720a097a70e73d6d06d0012a3e7d53b3997a6998f09877"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c012.check",
+  "sha256": "85509e198d67c48504517784394db095071f96e59a3f59d488e18bc842769422"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c012.log",
+  "sha256": "81aac48c31dff4b71dd7db208b775c921b3cbd2efd4dd97f38b180addb0e8606"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c013.check",
+  "sha256": "0bfee71b754974c2306c21d74001bc3f55a2337a8fe12014ca7f82f52ff9b66b"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c013.log",
+  "sha256": "dd865c9dd4a68320b0a3aa0ae5f149c93cdc0c541cc37d9e627279b07b72a1f0"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c014.check",
+  "sha256": "628be91dccd84edaf87244e58ea848bf719ccb289dd7fd3077eb015e31e06efb"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c014.log",
+  "sha256": "7363565829be58c358d65c199995e4068974b6a2305c407f3d9fe60ee3535bf3"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c015.check",
+  "sha256": "5c1c68af6e9ff3c40cd984dd65010f26a3147db75b5008f3e979066129b71b2c"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c015.log",
+  "sha256": "4c00832e173ca3cfc018cd29f20a47c4d1692da197d4f6cddf650ffead0a7a74"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c016.check",
+  "sha256": "eb15edd86e79b4c3e51d253bf4a16209d269d889a9dcaef81ce0cd2e4d3adcc8"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c016.log",
+  "sha256": "045969484fcb927362902c94def9599cb8c6f6f132b276385f09f8a2f0105756"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c017.check",
+  "sha256": "62e37417e2a566b249c5b06d9cc4eb91ccc3823599f2d7033d501ad1f25c4d36"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c017.log",
+  "sha256": "4f00a5d6977e2ca959bd92518041b79e421ee3b5297c9d74ab69fd738e453c16"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c018.check",
+  "sha256": "ef144aa8670eb18fbc74c72bdb041e9495662d6ef1d6ca152d5392f56f4375fc"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c018.log",
+  "sha256": "cf3851d6135232b2b8b75ccf136ec300e867ed9d55d27ffb027ae20e86667fc2"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c019.check",
+  "sha256": "51057c6fd83abe9e465162b590323ee165763b3d561bbeca96d14d7afd11f85a"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c019.log",
+  "sha256": "dd865c9dd4a68320b0a3aa0ae5f149c93cdc0c541cc37d9e627279b07b72a1f0"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c020.check",
+  "sha256": "e4a00c87ece35debaf77e28dfd5850753c9f135ff7de75cecc3c4395e7236125"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c020.log",
+  "sha256": "0fbf1233b4999c9e66a37b3461d1c3176e341116e495daccaa269d0533e238cf"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c021.check",
+  "sha256": "d33983aa4dc71f0068477946567890b0703fe954f084587b6f1ba29ec8730ded"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c021.log",
+  "sha256": "d4917b4d640896c17826e8293da3549a7d5f75dee5fce0ffaae1d5bf6a500b3d"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c022.check",
+  "sha256": "78881388746b51ba81ea7eec6dcefdcae1345153cb9ba85007bc3be39b56b64e"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c022.log",
+  "sha256": "b3565234dd9879596a8592f149e2bed217a2af0ddcacafee9b4632c49b388390"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c023.check",
+  "sha256": "0c2979112596884c1139038f1764444291185636b40649b697b449fdd89a048f"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c023.log",
+  "sha256": "65888653b501781b3604fcb5ad56ca8cbcb7e67362eba7eda24cb98e4bf46f90"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c024.check",
+  "sha256": "693ff2f660f0379a30bf52924626f75543836683d963274453cb9e0c1c704e8f"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c024.log",
+  "sha256": "b3565234dd9879596a8592f149e2bed217a2af0ddcacafee9b4632c49b388390"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c025.check",
+  "sha256": "129810fe77b6f1551f175679831bd859fd941b4bf2f93fff0464f3b5f7f7d291"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c025.log",
+  "sha256": "d9c08dac89bf335d06e80fd812f0c04939f0e81b9bd7a51f48d1c0319e42f044"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c026.check",
+  "sha256": "bdd30adee4e95da6ea91f0a9fdc0ba3804e6179295a412209cd3de0837418838"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c026.log",
+  "sha256": "4c00832e173ca3cfc018cd29f20a47c4d1692da197d4f6cddf650ffead0a7a74"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c027.check",
+  "sha256": "4d81c85cf91b6f42b4ac6d8caf7af5dad9241e7b66ca392645e5f860c3c3cdd7"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c027.log",
+  "sha256": "c1707f82c668e02700a4b12cf074ed6142cbb56618d313376a2a358887059998"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c028.check",
+  "sha256": "56d6b24f8f0f2192aaf36eb426e010f6d1a054f16af651949d547318fa5171f5"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c028.log",
+  "sha256": "7363565829be58c358d65c199995e4068974b6a2305c407f3d9fe60ee3535bf3"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c029.check",
+  "sha256": "ad7efd15208ad85f15654b81b46e7b7945c974afbf606d01d72b232e719b4952"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c029.log",
+  "sha256": "d4917b4d640896c17826e8293da3549a7d5f75dee5fce0ffaae1d5bf6a500b3d"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c030.check",
+  "sha256": "8c1514ff86ec0383725d5d658aefd6893b39f8ec7dc9d088b303b60497ccbbbc"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c030.log",
+  "sha256": "7363565829be58c358d65c199995e4068974b6a2305c407f3d9fe60ee3535bf3"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c031.check",
+  "sha256": "b1d02e60c8db98f44de4caecd812ff05ddf0e60fd997097903798ce61d3c929e"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c031.log",
+  "sha256": "c1707f82c668e02700a4b12cf074ed6142cbb56618d313376a2a358887059998"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c032.check",
+  "sha256": "be6143708c7c9fea8a7236d455a765331521dc691352dd3f2a66fa89ae81f4bd"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c032.log",
+  "sha256": "77812d5cafcf9eb4aaad80ef3ee02dd1c252b98dae214b1c33ae25ef63a2937a"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c033.check",
+  "sha256": "13faf0b4f04c36b6d3f64935938a540f818499d17055c817cdece9a2b90cfea9"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c033.log",
+  "sha256": "0fbf1233b4999c9e66a37b3461d1c3176e341116e495daccaa269d0533e238cf"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c034.check",
+  "sha256": "7c3a1c8170ac0c49d1ce7a25aba8dac6d684bc5c297495e67a92f822e181efbb"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c034.log",
+  "sha256": "0fbf1233b4999c9e66a37b3461d1c3176e341116e495daccaa269d0533e238cf"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c035.check",
+  "sha256": "8c3c701e6c6154b4f38ca51403651d8ab2330dc153f0f47102b91d149f054d63"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c035.log",
+  "sha256": "4f00a5d6977e2ca959bd92518041b79e421ee3b5297c9d74ab69fd738e453c16"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c036.check",
+  "sha256": "fb88a220f39960c9faab58d99a5baf57e7ad81937a4b9ecba3be4fc384e28448"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c036.log",
+  "sha256": "b42e0a6b6ce11fe371614b0d37b0eae035e8f62df7a60acd03aa6e4472db45bf"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c037.check",
+  "sha256": "34c7693a65a9003c8a6f8123b292eaefafa5c963f36a1baea2c79846d628d23f"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c037.log",
+  "sha256": "a259554d7595020c80e026349ee1b94cea44ebb393ecd837df7d503243559490"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c038.check",
+  "sha256": "9f3c1ed4a180de5722f64c372b756378f01142cb133216ec6d37f9a3ef95e15c"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c038.log",
+  "sha256": "285af765c0ea8732a6b20c8d625570cbb44e566aa5f08df935d8da9e9ac14216"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c039.check",
+  "sha256": "1a8a943b0607405df2836b314824c616b13687aba42cfbf3e847786b89eaf936"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c039.log",
+  "sha256": "c1707f82c668e02700a4b12cf074ed6142cbb56618d313376a2a358887059998"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c040.check",
+  "sha256": "aee80bcb257b418f3a49198d142572f9dda4f7c4cba770bf4742d44979d2707d"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c040.log",
+  "sha256": "4f00a5d6977e2ca959bd92518041b79e421ee3b5297c9d74ab69fd738e453c16"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c041.check",
+  "sha256": "edf64fca8c9f35bc986ca8e37daee52135201f8387ccd4f63654e6204122a1db"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c041.log",
+  "sha256": "82f0af8d1b973de2a7f41908ed4df2f01e09925fdde805799d2c1ef0240bc4ec"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c042.check",
+  "sha256": "7288bbf69873f36225ac788d01da50ab2d958c18f87a1c27b58bc26159492b9e"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c042.log",
+  "sha256": "4c00832e173ca3cfc018cd29f20a47c4d1692da197d4f6cddf650ffead0a7a74"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c043.check",
+  "sha256": "8e0ac146d2ec7d7f808a873860447cf63a76f31cb897104e4c1ed2a782692204"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c043.log",
+  "sha256": "4c00832e173ca3cfc018cd29f20a47c4d1692da197d4f6cddf650ffead0a7a74"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c044.check",
+  "sha256": "4d0951c661606f9401a14ad9e0e6cbd5689201d261be5337593ee281d5011448"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c044.log",
+  "sha256": "b56131087d3307a576e914797d479123806d4411001d78770b9b28ee0d059199"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c045.check",
+  "sha256": "2cbac3eebc220200d354bdfaffa6fae0dafbd26578decb039c193949dc6b31e1"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c045.log",
+  "sha256": "7363565829be58c358d65c199995e4068974b6a2305c407f3d9fe60ee3535bf3"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c046.check",
+  "sha256": "6a6e4d1821e06f2003e9eb06751ca0a31cf7329502b4a6887329314de82a9fd8"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c046.log",
+  "sha256": "dd865c9dd4a68320b0a3aa0ae5f149c93cdc0c541cc37d9e627279b07b72a1f0"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c047.check",
+  "sha256": "777b9dcf5a5c610bb239b8df1a1221043945e97223c05677b5b0b77c56d21802"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c047.log",
+  "sha256": "6db8dc27227ea108ab4f520e78a08b5fdb100d66cc6ff9a8a416a823930bb75d"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c048.check",
+  "sha256": "769b4ecf679a68e3c86346195c6a1773b63fd0d18eb44fa8556768f85eb7a5c5"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c048.log",
+  "sha256": "045969484fcb927362902c94def9599cb8c6f6f132b276385f09f8a2f0105756"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c049.check",
+  "sha256": "114e67d8e7632385a5588116647d6983cf37eaa0a4124395d3e12c8412ceb1b6"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c049.log",
+  "sha256": "d4917b4d640896c17826e8293da3549a7d5f75dee5fce0ffaae1d5bf6a500b3d"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c050.check",
+  "sha256": "60b77e45c445c60c901b40e5dfd529da5ad674b6d9516acc45e6bf86f0c6527e"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c050.log",
+  "sha256": "6f22dd5ca91f2d3909720a097a70e73d6d06d0012a3e7d53b3997a6998f09877"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c051.check",
+  "sha256": "8612234642423af4a92612f22db67a9ef4555d85522dd6aea7dae4f82d15f538"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c051.log",
+  "sha256": "b3565234dd9879596a8592f149e2bed217a2af0ddcacafee9b4632c49b388390"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c052.check",
+  "sha256": "d140b690e2672e09a908a7223b4a6b8e7067e78967b8c4a593871828431ecfb5"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c052.log",
+  "sha256": "b3565234dd9879596a8592f149e2bed217a2af0ddcacafee9b4632c49b388390"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c053.check",
+  "sha256": "5be4a3f3bd9447696fbfa42fa13fcb98f0339927ac83b7941f96c718a0570587"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c053.log",
+  "sha256": "285af765c0ea8732a6b20c8d625570cbb44e566aa5f08df935d8da9e9ac14216"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c054.check",
+  "sha256": "d5d6024e4368877d3ebd1c142f5f585969bde7c094fe8237c863e25e89207ae1"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c054.log",
+  "sha256": "6914ddbc62e0d1c38aef56aebc809a467e7c98c711bcc54cbab534c13b8e7b7d"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c055.check",
+  "sha256": "f6771615ccea9ba2e48b00ab677b092ea7ee1cd73db470d05f4fbe0943f71652"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c055.log",
+  "sha256": "6f22dd5ca91f2d3909720a097a70e73d6d06d0012a3e7d53b3997a6998f09877"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c056.check",
+  "sha256": "b3e9c3a3e6d4a221f4dbdf5a1867d5fa3655d2fea476fe9f11a78fd48175fb00"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c056.log",
+  "sha256": "6f22dd5ca91f2d3909720a097a70e73d6d06d0012a3e7d53b3997a6998f09877"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c057.check",
+  "sha256": "f8fa769a2fc91b136f890570a92683899d316a79cc90c92a45ddb28761b6da6d"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c057.log",
+  "sha256": "8a01f91311adbd555afd6a63652a20d874e7aae049e44df4fa09a3df460b10b4"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c058.check",
+  "sha256": "2ad9ce97f5dbd1b994d79adf208e03fc15a8b9208a95c27b663f6416040e57af"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c058.log",
+  "sha256": "50b59089d849f43a0bc150fb09285e743954178d7f9403b4411e809f32aea7b5"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c059.check",
+  "sha256": "209771b727d517809812beabefbc4e571b230b3eaadcebdb7600ee934fc8628d"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c059.log",
+  "sha256": "b3565234dd9879596a8592f149e2bed217a2af0ddcacafee9b4632c49b388390"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c060.check",
+  "sha256": "69c2ffd0f07ebc95921ad66d362ee590271b0217b0118a44f916220f8a9242fc"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c060.log",
+  "sha256": "0fbf1233b4999c9e66a37b3461d1c3176e341116e495daccaa269d0533e238cf"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c061.check",
+  "sha256": "f33c349cf0c56b34301128776322b0efcc243cdec6f20bd6c347ba258b1ea6ed"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c061.log",
+  "sha256": "4c00832e173ca3cfc018cd29f20a47c4d1692da197d4f6cddf650ffead0a7a74"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c062.check",
+  "sha256": "22dcd720a36247ffd3fbe89dfc1dd7b39f4f5d27fd8697b122c76b8d22090d85"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c062.log",
+  "sha256": "d4917b4d640896c17826e8293da3549a7d5f75dee5fce0ffaae1d5bf6a500b3d"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c063.check",
+  "sha256": "9d542f6b49f05597652ef19ea90748692eaffb2110dee4f7f1e7698215aef7a8"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c063.log",
+  "sha256": "9728374c6fc0cfa542446d5d25c3bdf86997407c57257e046ab3bdb55acc4da5"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c064.check",
+  "sha256": "441b6ca7aa7be0dd1b8b62a2d4f98c7600013bb72e772d78dfb4fe2128eb7bb5"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c064.log",
+  "sha256": "0afd05570172a76b2c1fe9377ac37a66d2f06530edb6d1f963e45ef4679ff264"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c065.check",
+  "sha256": "85aad5564eea535d619fd8d7ab8468442b5aa3a21eb3d6c02d158807316a6e33"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c065.log",
+  "sha256": "0cadea0e6cd989f5d01943f1d44da2ffe0a503e99d709000564eb35ab16641a6"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c066.check",
+  "sha256": "051b156978023d373560591bbe9d3acc2bca41cb6523be1f9db391d0e21909ed"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c066.log",
+  "sha256": "28a43528eb8b6a1fafeb69af16711a9555174f3ffb855c951f6ad7d0f6f86266"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c067.check",
+  "sha256": "5fc3140028fd4c8a7217dbfd4597051ec2a0291d98bb682d9b6cfd6d969649b2"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c067.log",
+  "sha256": "93c3f2e74cb6e6aabacc3e0c7903521ea88178d627000e8353e174fe3c1f1d08"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c068.check",
+  "sha256": "2c80e666aac38295f784592c99532ae34d10d718618f729c91df7ad451bf234f"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c068.log",
+  "sha256": "8f02642a8d074ab430a85e4795cd2304933ac3d751ad0d6e988596b2a250bd6e"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c069.check",
+  "sha256": "f7d309b2b865335c2981577daba8836cb7cb55c3e34b08895e688d1d25dbdcfe"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c069.log",
+  "sha256": "93c3f2e74cb6e6aabacc3e0c7903521ea88178d627000e8353e174fe3c1f1d08"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c070.check",
+  "sha256": "d9feead40f85a8557f5f09db33141bf6468ca65cb6af34bb66bf06fcc598010d"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c070.log",
+  "sha256": "0cadea0e6cd989f5d01943f1d44da2ffe0a503e99d709000564eb35ab16641a6"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c071.check",
+  "sha256": "b0011a512fbae77329a60637cc3b0adcd10ea6bcc0f8aa28008f5ded49c4bbb1"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c071.log",
+  "sha256": "623745bf4d48bbfd73b1a576a26329b76b983851e0335909eac56e972242a344"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c072.check",
+  "sha256": "a3b5133e6636218681b7a31bad770291b7fb589121164446840289fc1dc93ed8"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c072.log",
+  "sha256": "28a43528eb8b6a1fafeb69af16711a9555174f3ffb855c951f6ad7d0f6f86266"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c073.check",
+  "sha256": "3563304eeb15aa8ed06617ef5583ee13b4efb51a1b0040b8693f795ee7ffed07"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c073.log",
+  "sha256": "8f02642a8d074ab430a85e4795cd2304933ac3d751ad0d6e988596b2a250bd6e"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c074.check",
+  "sha256": "43d98e814e61d45f0423a6549ae3891a6c7368d465709e5a6da0cb35ab5ded18"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c074.log",
+  "sha256": "bbb898b53e192dbadde17a0dae6f7ecaaff57a436ed8280dba36f1ab9d978a9d"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c075.check",
+  "sha256": "024df0edbeebccde7770bd99c7776d6ebaec9b4fe29c46cb264378af54bfe659"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c075.log",
+  "sha256": "bbb898b53e192dbadde17a0dae6f7ecaaff57a436ed8280dba36f1ab9d978a9d"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c076.check",
+  "sha256": "a7a01c4a152985659dac5b07ccf73564e4e439095a298f8263a0d071d9393508"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c076.log",
+  "sha256": "80938c968c61e81293ecc088bbba709bb9bf6c9a7f61708368932d813b562913"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c077.check",
+  "sha256": "7ac25c9eb3562d44495f6ce112d26dfe14245ace35cf4f9313e648ba2ae6989a"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c077.log",
+  "sha256": "045969484fcb927362902c94def9599cb8c6f6f132b276385f09f8a2f0105756"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c078.check",
+  "sha256": "3946901fbd2b70d6bbf67f16a16e1a81677e9e5515a3fa3ecc5f0a657d81967b"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c078.log",
+  "sha256": "81aac48c31dff4b71dd7db208b775c921b3cbd2efd4dd97f38b180addb0e8606"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c079.check",
+  "sha256": "fee42cf86da2b40b6237819ca589faac8ab158698209457ca5e7676d32ca537d"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c079.log",
+  "sha256": "81aac48c31dff4b71dd7db208b775c921b3cbd2efd4dd97f38b180addb0e8606"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c080.check",
+  "sha256": "6f3455f56840277d6427f243db4b113fa2e27cb0d10d155c665a086be63b5158"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c080.log",
+  "sha256": "75ec59357ab5df0f2ca2ec74911fee683b469db2bd4e3a68b41a7de32c97137b"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c081.check",
+  "sha256": "e04e57f94a2e92edf9ac5b5e49ac6fbed15ae63cd4a690918dea8e5345af71a7"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c081.log",
+  "sha256": "623745bf4d48bbfd73b1a576a26329b76b983851e0335909eac56e972242a344"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c082.check",
+  "sha256": "3f6bd612bdb9ea4ce00e9edf3972d715343493c2f663e9d54d57140915676e7d"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c082.log",
+  "sha256": "80938c968c61e81293ecc088bbba709bb9bf6c9a7f61708368932d813b562913"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c083.check",
+  "sha256": "9a06d021206977a2abf4bbc27557d681910e1065a1e5574e316c254271df6200"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c083.log",
+  "sha256": "77812d5cafcf9eb4aaad80ef3ee02dd1c252b98dae214b1c33ae25ef63a2937a"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c084.check",
+  "sha256": "2e370f693f54680964df775afb21aabf18a59ff6f3b6126491d118e88980089d"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c084.log",
+  "sha256": "623745bf4d48bbfd73b1a576a26329b76b983851e0335909eac56e972242a344"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c085.check",
+  "sha256": "48508788543b5741834a13cd96ef3646de32704c36ceb9230ae64d9ac5ea5f87"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c085.log",
+  "sha256": "81aac48c31dff4b71dd7db208b775c921b3cbd2efd4dd97f38b180addb0e8606"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c086.check",
+  "sha256": "7243f20fe8fb3a9f74a05c2901c263a4ffb54ead24f3dc13eb0ab33504cbe769"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c086.log",
+  "sha256": "045969484fcb927362902c94def9599cb8c6f6f132b276385f09f8a2f0105756"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c087.check",
+  "sha256": "a9a35a6e7d155b98c0512b8d2823303cf979428a5e2c58a075398e2279b17edb"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c087.log",
+  "sha256": "6f22dd5ca91f2d3909720a097a70e73d6d06d0012a3e7d53b3997a6998f09877"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c088.check",
+  "sha256": "e201ae4db9c352c98dfb49ff4ee5f13d052bf40026633512960e8232a48e6721"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c088.log",
+  "sha256": "80938c968c61e81293ecc088bbba709bb9bf6c9a7f61708368932d813b562913"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c089.check",
+  "sha256": "5b1a26263352dc433f1ec1397088baf0aa4aef6414c4b58db6df30cd0ebbfca4"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c089.log",
+  "sha256": "c1707f82c668e02700a4b12cf074ed6142cbb56618d313376a2a358887059998"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c090.check",
+  "sha256": "a543720409e0a7d18ee403e82be473483da181d13eea8c5f444217ee688075f9"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c090.log",
+  "sha256": "4c00832e173ca3cfc018cd29f20a47c4d1692da197d4f6cddf650ffead0a7a74"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c091.check",
+  "sha256": "514846585699d95d79911d1055dbe259744fe338efd6dba98cf6618b14f7ec05"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c091.log",
+  "sha256": "6f22dd5ca91f2d3909720a097a70e73d6d06d0012a3e7d53b3997a6998f09877"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c092.check",
+  "sha256": "ef2ddf5e04fe1c11afc6d5a7f64a531c21e8aa2ac7caf4438e77c013e6ff75fc"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c092.log",
+  "sha256": "09ddd55725a8c325eebcc3650698ca0419e7646c63f41973fccf2da3ec1cc37f"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c093.check",
+  "sha256": "3803f3764460f12fa2ae4bc725ea48b79b625885d6c7b6c17823720ee6df50e9"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c093.log",
+  "sha256": "56a8fb2b71a377db81b78b44c231d089c3614d5a3b73a25e80ace5dbcb4cee55"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c094.check",
+  "sha256": "dbc9d1dce230130a9ca8d8c08ae4ec90d26d68eccb0addb2b99a7b4f2f592503"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c094.log",
+  "sha256": "d4917b4d640896c17826e8293da3549a7d5f75dee5fce0ffaae1d5bf6a500b3d"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c095.check",
+  "sha256": "d3b22c8bb61aa3beda024a7c79b9e3440b5da75a073ffe52e81ecb6e8990140f"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c095.log",
+  "sha256": "6db8dc27227ea108ab4f520e78a08b5fdb100d66cc6ff9a8a416a823930bb75d"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c096.check",
+  "sha256": "abb4909f091cdd91f2903d4bf9f5487aea94b69680288b52a1cbf525bd59c77f"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c096.log",
+  "sha256": "28a43528eb8b6a1fafeb69af16711a9555174f3ffb855c951f6ad7d0f6f86266"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c097.check",
+  "sha256": "a2df449e7e32b4a22713f882b6adac3f71a284dde45a7915a4dd1191c2c399e1"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c097.log",
+  "sha256": "80938c968c61e81293ecc088bbba709bb9bf6c9a7f61708368932d813b562913"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c098.check",
+  "sha256": "02168a65d8aeaf9d83ecc026ce925166ab172657f960a10de917e6df4d4ba68e"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c098.log",
+  "sha256": "29147f896b859b6db86ba849ec693aa62a7b3e9cc361db67b1cc816f804ddbf7"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c099.check",
+  "sha256": "ca75e4b1535e51c91e7d0dddb780a190d3fcb7617c7bdf7ad2d51afea0aa5685"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c099.log",
+  "sha256": "93c3f2e74cb6e6aabacc3e0c7903521ea88178d627000e8353e174fe3c1f1d08"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c100.check",
+  "sha256": "6b3ce17d5a2a05af68eea4f17c1159c7486a03b67264e961f51c580655f80a37"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c100.log",
+  "sha256": "80938c968c61e81293ecc088bbba709bb9bf6c9a7f61708368932d813b562913"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c101.check",
+  "sha256": "974826cb435d63f6220e5b496bc2653d452408823a72e30e8fb2bed3494435cb"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c101.log",
+  "sha256": "0cadea0e6cd989f5d01943f1d44da2ffe0a503e99d709000564eb35ab16641a6"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c102.check",
+  "sha256": "890d3c9a8f71d2bc3ab925a798bdeee8a89cc10a7cd878a0b418c6a78801beb8"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c102.log",
+  "sha256": "c53bd517d7602ac0150b16cfb6fb9abd863270cceb866c901cfd8621aeb1bcae"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c103.check",
+  "sha256": "fa2705f7accbe2fadf7eff296824ca839a165ebdeab135be38ea870cfba6c3ef"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c103.log",
+  "sha256": "045969484fcb927362902c94def9599cb8c6f6f132b276385f09f8a2f0105756"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c104.check",
+  "sha256": "fd9d5db358ae8bc6fec56c1dff3085474a29a9c9954b898011a06b352c5ef370"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c104.log",
+  "sha256": "28a43528eb8b6a1fafeb69af16711a9555174f3ffb855c951f6ad7d0f6f86266"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c105.check",
+  "sha256": "9337db8c179391ef7ca698b779d7c8baa59c4c249294b90acad11fc14bc9f49f"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c105.log",
+  "sha256": "8f02642a8d074ab430a85e4795cd2304933ac3d751ad0d6e988596b2a250bd6e"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c106.check",
+  "sha256": "866308ee5937df3913d5b5faa4b6948e9345c2522af8859f30556c89d2965fa0"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c106.log",
+  "sha256": "93c3f2e74cb6e6aabacc3e0c7903521ea88178d627000e8353e174fe3c1f1d08"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c107.check",
+  "sha256": "e3ce77365f7028438cbdbb0d7e333cb74382abf2abc504d53ea79cfb30d2190e"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c107.log",
+  "sha256": "81aac48c31dff4b71dd7db208b775c921b3cbd2efd4dd97f38b180addb0e8606"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c108.check",
+  "sha256": "76c5dad365f590a30a70362c386efcf57287813c3103ecd5d30e22f1c8ba1782"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c108.log",
+  "sha256": "a309ee40f26827f0b920a58ccc7b8cc626af03ca40a27043e0226416c5c86614"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c109.check",
+  "sha256": "1c068a91ad87b4869a834a25748ed86fe3d869c2d17e11458c1b589975e271ae"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c109.log",
+  "sha256": "bbb898b53e192dbadde17a0dae6f7ecaaff57a436ed8280dba36f1ab9d978a9d"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c110.check",
+  "sha256": "7d9d7eabb7a7a045471ae5b5721240938b3a1d9a34983c844147adf312eb44ec"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c110.log",
+  "sha256": "c53bd517d7602ac0150b16cfb6fb9abd863270cceb866c901cfd8621aeb1bcae"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c111.check",
+  "sha256": "d227fb50fe6d4597c0b6f54d643f69f144dd29fae1be4455cb84bd2b838886e6"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c111.log",
+  "sha256": "bbb898b53e192dbadde17a0dae6f7ecaaff57a436ed8280dba36f1ab9d978a9d"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c112.check",
+  "sha256": "c5e71e01402378cc360304b1ed020fe159dc11b3f443779d2ea7196b2837e133"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c112.log",
+  "sha256": "0cadea0e6cd989f5d01943f1d44da2ffe0a503e99d709000564eb35ab16641a6"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c113.check",
+  "sha256": "d52776b088e458c6616e5209f22e2231f4830c00e5004c32cb74efebd33887bc"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c113.log",
+  "sha256": "80938c968c61e81293ecc088bbba709bb9bf6c9a7f61708368932d813b562913"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c114.check",
+  "sha256": "d3c43f0df6af29d0335a818e9d17f85122e472d5ea48ffca45b2b3c79f098a4c"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c114.log",
+  "sha256": "80938c968c61e81293ecc088bbba709bb9bf6c9a7f61708368932d813b562913"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c115.check",
+  "sha256": "c6390c236711fef26d3c065afebfba57656207aa360093a51b275d677526d4f8"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c115.log",
+  "sha256": "c53bd517d7602ac0150b16cfb6fb9abd863270cceb866c901cfd8621aeb1bcae"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c116.check",
+  "sha256": "299dc6fcf74e8195141b495cd81d806e9bd9cc2aaba84ff3b8813a42d90e1651"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c116.log",
+  "sha256": "77812d5cafcf9eb4aaad80ef3ee02dd1c252b98dae214b1c33ae25ef63a2937a"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c117.check",
+  "sha256": "79d2162030e7488b599226e9180f18f49af94c33f32fe802e5da73ddd59f3bc5"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c117.log",
+  "sha256": "a992c6b2c6727879f90ce3c7d31a6a293439ffc05c19a4e6adc54af81ab2dacf"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c118.check",
+  "sha256": "4e6bcebfe4b50cc719137afc7a481579e2b610dfcd68d46397c681c7d8d800c9"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c118.log",
+  "sha256": "cf46bb9bff7f169783669663dbcc42462682ee4215e60109d2133db036e906ba"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c119.check",
+  "sha256": "dd8162e601a19ca13e01077e77b75f703e4a40688faae6596ff4b5b8631aa8cf"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c119.log",
+  "sha256": "b42e0a6b6ce11fe371614b0d37b0eae035e8f62df7a60acd03aa6e4472db45bf"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c120.check",
+  "sha256": "b4c3c0c0ceb83384da34898093cef523e1bbce6eff3983d58c7da30a48e86054"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c120.log",
+  "sha256": "77812d5cafcf9eb4aaad80ef3ee02dd1c252b98dae214b1c33ae25ef63a2937a"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c121.check",
+  "sha256": "e812320c12243a18a2a9036e208b11ef94cbce8e69b46cf876d562a7fe747882"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c121.log",
+  "sha256": "0fbf1233b4999c9e66a37b3461d1c3176e341116e495daccaa269d0533e238cf"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c122.check",
+  "sha256": "6c2ce9220d09cf17c890505940fb79458700597f34dc325bef3fa71f5962d0a7"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c122.log",
+  "sha256": "8a01f91311adbd555afd6a63652a20d874e7aae049e44df4fa09a3df460b10b4"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c123.check",
+  "sha256": "ed6e2ceb12a63ba78dc8b78cf0931570e25add4a3489810b53f56382c0a7cfe8"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c123.log",
+  "sha256": "6db8dc27227ea108ab4f520e78a08b5fdb100d66cc6ff9a8a416a823930bb75d"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c124.check",
+  "sha256": "c9b4a8f5bcc91a99e19b095a1fd5049ae2a156d33270f735ea8c94a788c44568"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c124.log",
+  "sha256": "0fbf1233b4999c9e66a37b3461d1c3176e341116e495daccaa269d0533e238cf"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c125.check",
+  "sha256": "acb8d330cba58d26aaa31c29eed719a28dee594d0d1f85a14b4b20236dce3678"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c125.log",
+  "sha256": "0232aff820189f7458e16ebd34ea30ed416c50bd008ad677856ee4a4fda7772e"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c126.check",
+  "sha256": "03e76a486e3de257593b3556331b25fcda0964deaac9a2a050625a876596b95a"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c126.log",
+  "sha256": "ffba3beeff95a7adcefcb98c10e74a640f70061227389e5791f57085cd27785a"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c127.check",
+  "sha256": "abfd2d11028f4ec70bba93e65fe512781c1f8806a0d32ee4f02888ed318df167"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c127.log",
+  "sha256": "0ab57661bca17f971d126d49d9b85657f86afa070a68840f50292df64f5868a8"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c128.check",
+  "sha256": "38dd8946875b8f793f6a24338ccae86569a04af676e60026da1be2c27b0fb5d1"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c128.log",
+  "sha256": "3925b40257fee3f3c6abd88321f365fe7e849f1b22f771eb0ce2eab45e2becb7"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c129.check",
+  "sha256": "3e04c1af8348a039b30643fd16926ed2791c759201c0a652e17a8698a0983db2"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c129.log",
+  "sha256": "a309ee40f26827f0b920a58ccc7b8cc626af03ca40a27043e0226416c5c86614"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c130.check",
+  "sha256": "5ff57276a6760799edf6f9908cfa41004e64da2d9aa013817bb9914564b6761a"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c130.log",
+  "sha256": "a309ee40f26827f0b920a58ccc7b8cc626af03ca40a27043e0226416c5c86614"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c131.check",
+  "sha256": "ab20b8cbf80b21efa2aeaeba0295ff634d793d3ac3bef5642141dbf9e54bec1d"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c131.log",
+  "sha256": "8f02642a8d074ab430a85e4795cd2304933ac3d751ad0d6e988596b2a250bd6e"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c132.check",
+  "sha256": "11d740590d2565e21f2c2ea0aba017fea05db82b50255abdd5acd57f5c90be62"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c132.log",
+  "sha256": "3925b40257fee3f3c6abd88321f365fe7e849f1b22f771eb0ce2eab45e2becb7"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c133.check",
+  "sha256": "6ac3f53726faea53498bd548067eddffd7f10cfbd4160153dd9a7e64f092bac7"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c133.log",
+  "sha256": "045969484fcb927362902c94def9599cb8c6f6f132b276385f09f8a2f0105756"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c134.check",
+  "sha256": "f65174c1d20fb6731f9a8e098ff7e95375d3e31318c2705ae8e1465080aa43a2"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c134.log",
+  "sha256": "81aac48c31dff4b71dd7db208b775c921b3cbd2efd4dd97f38b180addb0e8606"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c135.check",
+  "sha256": "5e7512cf516804eef2dd63a272aff892a17ddc8fc8f5d90f1b18afe5d504b162"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c135.log",
+  "sha256": "4f00a5d6977e2ca959bd92518041b79e421ee3b5297c9d74ab69fd738e453c16"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c136.check",
+  "sha256": "2447030892809636dc5ed61ef8af662f797b0d0ee5386bea2fd962665f1b9a8a"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c136.log",
+  "sha256": "a309ee40f26827f0b920a58ccc7b8cc626af03ca40a27043e0226416c5c86614"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c137.check",
+  "sha256": "2aa06a77a671f4acef82b7c8b21ef741c055c0617d0c747806018f50c6599b84"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c137.log",
+  "sha256": "77812d5cafcf9eb4aaad80ef3ee02dd1c252b98dae214b1c33ae25ef63a2937a"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c138.check",
+  "sha256": "f14d3d70b62ccd5488daa48ef3b431a50c9f798ccf4af5a9c337ca29a8e5988b"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c138.log",
+  "sha256": "0cadea0e6cd989f5d01943f1d44da2ffe0a503e99d709000564eb35ab16641a6"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c139.check",
+  "sha256": "3b7163053677ae484186876fc7cc753b968ccca27489737a6a652836a74bf3a5"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c139.log",
+  "sha256": "81aac48c31dff4b71dd7db208b775c921b3cbd2efd4dd97f38b180addb0e8606"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c140.check",
+  "sha256": "2c792fcc43a441e022bc124697194afd2747864c54631b0a9308bfcd415d43d6"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c140.log",
+  "sha256": "93c3f2e74cb6e6aabacc3e0c7903521ea88178d627000e8353e174fe3c1f1d08"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c141.check",
+  "sha256": "5e3b654583366349b8f9515ff79a1d9c80fa17baceb8ca80d3ef3c9089751b0d"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c141.log",
+  "sha256": "77812d5cafcf9eb4aaad80ef3ee02dd1c252b98dae214b1c33ae25ef63a2937a"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c142.check",
+  "sha256": "b98286a404cf1e0989ed24bac4a0913d8934c9b662a900800262676da1801593"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c142.log",
+  "sha256": "6db8dc27227ea108ab4f520e78a08b5fdb100d66cc6ff9a8a416a823930bb75d"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c143.check",
+  "sha256": "405eb8c78a195de808d672984a28f94691b7e7a1ed9a49bc48b7b3379a18b1ad"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c143.log",
+  "sha256": "d4917b4d640896c17826e8293da3549a7d5f75dee5fce0ffaae1d5bf6a500b3d"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c144.check",
+  "sha256": "c40d2ce634bc106b26dd188d40c3c5664404af000570002bd227464a0da5ed94"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c144.log",
+  "sha256": "35c4bd56d4eb8aa79ebf29ef0fac0e265dda858451846b63fa9fbadb5ac3a8c3"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c145.check",
+  "sha256": "02a0fe71c34986907a9cdd7ce188c334f46dc9a13f4eb284775f1c9ddc25eada"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c145.log",
+  "sha256": "80938c968c61e81293ecc088bbba709bb9bf6c9a7f61708368932d813b562913"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c146.check",
+  "sha256": "bae42e2425c25c402461a15f18e32c99a3cc16b6f6f3448a2e5a0c8f98702a1b"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c146.log",
+  "sha256": "8f02642a8d074ab430a85e4795cd2304933ac3d751ad0d6e988596b2a250bd6e"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c147.check",
+  "sha256": "9a8dbf8b8585c00555cdd4b24282a2489cfa7bb95186dad0913317b1bca7a207"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c147.log",
+  "sha256": "045969484fcb927362902c94def9599cb8c6f6f132b276385f09f8a2f0105756"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c148.check",
+  "sha256": "b2e9e8015e52cd4c0801abacb42d435f784364e6f1e08e3eb0e690ec45d0a720"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c148.log",
+  "sha256": "bbb898b53e192dbadde17a0dae6f7ecaaff57a436ed8280dba36f1ab9d978a9d"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c149.check",
+  "sha256": "f28c8b7d30ac3d2e499b416003197b711cbaa78941742a2fb2646d25244e5e6e"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c149.log",
+  "sha256": "b56131087d3307a576e914797d479123806d4411001d78770b9b28ee0d059199"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c150.check",
+  "sha256": "d04efc3756ee0b6e10ee4523f201763dcdb4909479a3878550483171e55f6a8e"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c150.log",
+  "sha256": "a992c6b2c6727879f90ce3c7d31a6a293439ffc05c19a4e6adc54af81ab2dacf"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c151.check",
+  "sha256": "05329219fee52ffde7d021c206274a576668c491b351f8cc3309265eff9276d9"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c151.log",
+  "sha256": "dd865c9dd4a68320b0a3aa0ae5f149c93cdc0c541cc37d9e627279b07b72a1f0"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c152.check",
+  "sha256": "0a1d76f0dd43578be1011f40df222e86ef7aff47b14aaf8f4c8254e240571de0"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c152.log",
+  "sha256": "a309ee40f26827f0b920a58ccc7b8cc626af03ca40a27043e0226416c5c86614"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c153.check",
+  "sha256": "dbc1a8ba9901cff35ef39f2a17ec5b02fa32f58fe92dd878e4eb996793e0f57b"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c153.log",
+  "sha256": "77812d5cafcf9eb4aaad80ef3ee02dd1c252b98dae214b1c33ae25ef63a2937a"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c154.check",
+  "sha256": "8f5811c5d7aa69c25f5d0dc25d12f7c7dcff1ac12a506de23bf3009a9d5be918"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c154.log",
+  "sha256": "045969484fcb927362902c94def9599cb8c6f6f132b276385f09f8a2f0105756"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c155.check",
+  "sha256": "f3faf431794ba5896accda7d015349fbbe6fa779b022832fb1712f4f837c9699"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c155.log",
+  "sha256": "045969484fcb927362902c94def9599cb8c6f6f132b276385f09f8a2f0105756"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c156.check",
+  "sha256": "b28b38185afd4d4709ad3de45b5242c04d09b59607399992c403a74880e627fc"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c156.log",
+  "sha256": "81aac48c31dff4b71dd7db208b775c921b3cbd2efd4dd97f38b180addb0e8606"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c157.check",
+  "sha256": "076bbcc7e424e890bfa81176e86bb690d5dc4c40e9d7b020c08e31d15e78289c"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c157.log",
+  "sha256": "4c00832e173ca3cfc018cd29f20a47c4d1692da197d4f6cddf650ffead0a7a74"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c158.check",
+  "sha256": "bd78fe3632aec8864c56749da5d184fdb31c1c8d468183c1ca23ce470c9634f4"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c158.log",
+  "sha256": "6f22dd5ca91f2d3909720a097a70e73d6d06d0012a3e7d53b3997a6998f09877"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c159.check",
+  "sha256": "6fa8f251ef6cfc035a463f76ed6aa037f026989ef194ae569ee74fc6497c5ccd"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c159.log",
+  "sha256": "6db8dc27227ea108ab4f520e78a08b5fdb100d66cc6ff9a8a416a823930bb75d"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c160.check",
+  "sha256": "7460046aaabadd3f28a40028d0440ab09916cd2141821e45c5627e12c5581ffe"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c160.log",
+  "sha256": "35c4bd56d4eb8aa79ebf29ef0fac0e265dda858451846b63fa9fbadb5ac3a8c3"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c161.check",
+  "sha256": "f7342744685583d4968d149a2141cfe0fe00039635826c4bdf883f5220058784"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c161.log",
+  "sha256": "93c3f2e74cb6e6aabacc3e0c7903521ea88178d627000e8353e174fe3c1f1d08"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c162.check",
+  "sha256": "fd9679530717f3b0b830221fdcde8aa64a28318bdea2a9837b0dc6c509433c96"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c162.log",
+  "sha256": "3925b40257fee3f3c6abd88321f365fe7e849f1b22f771eb0ce2eab45e2becb7"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c163.check",
+  "sha256": "a581daf44ac0a1af7291de3813f10f5c37e8343cafa479118ddabb38abf305f9"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c163.log",
+  "sha256": "a309ee40f26827f0b920a58ccc7b8cc626af03ca40a27043e0226416c5c86614"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c164.check",
+  "sha256": "2b086e894b947a36386ba42b9169add6d4d9088dec7d3bae1cc6a6f45b110cb3"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c164.log",
+  "sha256": "a309ee40f26827f0b920a58ccc7b8cc626af03ca40a27043e0226416c5c86614"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c165.check",
+  "sha256": "b41f9db6c7eee1af2b83ed5bf81d6468d0c899effb557aec9c165315e45e38ef"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c165.log",
+  "sha256": "93c3f2e74cb6e6aabacc3e0c7903521ea88178d627000e8353e174fe3c1f1d08"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c166.check",
+  "sha256": "d8904ba562a96bed1e46e2bed1c2692373dce1985e58a47d9eb9e3437f2da42f"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c166.log",
+  "sha256": "623745bf4d48bbfd73b1a576a26329b76b983851e0335909eac56e972242a344"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c167.check",
+  "sha256": "8528a8d9325b057cd55d28d878a910054859f1c2aea30e5beff2366115319cae"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c167.log",
+  "sha256": "c53bd517d7602ac0150b16cfb6fb9abd863270cceb866c901cfd8621aeb1bcae"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c168.check",
+  "sha256": "c7dd2885ef75a5b496f144d1c2bbc6b623f7abc010b9eb057a0bb65181f11489"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c168.log",
+  "sha256": "29147f896b859b6db86ba849ec693aa62a7b3e9cc361db67b1cc816f804ddbf7"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c169.check",
+  "sha256": "3b02dd514ca2ca6cd8b14eef5b7eaa1a463fcb9ab272753c380775693d3b2283"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c169.log",
+  "sha256": "93c3f2e74cb6e6aabacc3e0c7903521ea88178d627000e8353e174fe3c1f1d08"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c170.check",
+  "sha256": "da40de0619075dd9afc5dcb039575a9262676b9b8d008f2b16b9947e8c0e6431"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c170.log",
+  "sha256": "0cadea0e6cd989f5d01943f1d44da2ffe0a503e99d709000564eb35ab16641a6"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c171.check",
+  "sha256": "5ea096ac5a97d476a241ee2ed8d58cafa346b6004bf84ff06a651bc31754668c"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c171.log",
+  "sha256": "8f02642a8d074ab430a85e4795cd2304933ac3d751ad0d6e988596b2a250bd6e"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c172.check",
+  "sha256": "51b1505e5ed26b98cde4c71c74d0ec6a48303cb59c3928b8082a7e73f08d57c8"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c172.log",
+  "sha256": "81aac48c31dff4b71dd7db208b775c921b3cbd2efd4dd97f38b180addb0e8606"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c173.check",
+  "sha256": "94765c832cb2055befac6db4ef5b050c617bf2d0efc183de1645c41c159bcd58"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c173.log",
+  "sha256": "8a01f91311adbd555afd6a63652a20d874e7aae049e44df4fa09a3df460b10b4"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c174.check",
+  "sha256": "b7ae4ba07453dccc4e73ce9a6d3b00ff4fff482b8e16eb93c95c4eddd7f7b67e"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c174.log",
+  "sha256": "b3565234dd9879596a8592f149e2bed217a2af0ddcacafee9b4632c49b388390"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c175.check",
+  "sha256": "eb7fd3513fb9908772482dee14a509d0175674a7e00bdcea9636f73abe6b589e"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c175.log",
+  "sha256": "894068b233b858fa005fe6d97729736cafaaf666852b4b96cb23ac1991474144"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c176.check",
+  "sha256": "97523ccd8ffd5d1d4defeb52ca6067133d078187c2176f2976a1b3439b2f0da6"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c176.log",
+  "sha256": "a309ee40f26827f0b920a58ccc7b8cc626af03ca40a27043e0226416c5c86614"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c177.check",
+  "sha256": "f3d3c2741ab743becba8d135d6f5fe97b0b7ebda71228294507976a49a468b9b"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c177.log",
+  "sha256": "80938c968c61e81293ecc088bbba709bb9bf6c9a7f61708368932d813b562913"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c178.check",
+  "sha256": "c8412225168dcc4cd0fbdf3424b4da52f52218d6f7fd590e1c86eb84f39b0227"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c178.log",
+  "sha256": "623745bf4d48bbfd73b1a576a26329b76b983851e0335909eac56e972242a344"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c179.check",
+  "sha256": "26b8e2a292739a63643143cf34ce7e48242042183c6713b5086ef50c4e7a48d2"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c179.log",
+  "sha256": "623745bf4d48bbfd73b1a576a26329b76b983851e0335909eac56e972242a344"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c180.check",
+  "sha256": "1a3821c3fb580f4d3c22f9e73ade5ed4bb2017f3e4e5bf89e975b4786f820b2b"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c180.log",
+  "sha256": "93c3f2e74cb6e6aabacc3e0c7903521ea88178d627000e8353e174fe3c1f1d08"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c181.check",
+  "sha256": "e21a42a79ca91fc2f46aa6d9cad2b384cbbc09da6c15a5a9e906632768451e91"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c181.log",
+  "sha256": "045969484fcb927362902c94def9599cb8c6f6f132b276385f09f8a2f0105756"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c182.check",
+  "sha256": "bb4559124f0552b588b8be129a34de82d5f2d953405b3adcd752635c7d77ddb2"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c182.log",
+  "sha256": "dd865c9dd4a68320b0a3aa0ae5f149c93cdc0c541cc37d9e627279b07b72a1f0"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c183.check",
+  "sha256": "a384f48af22a7fe0450d8472407f6a38a5a1fc438e5aa46c01e4bbc1ef5646d6"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c183.log",
+  "sha256": "b3565234dd9879596a8592f149e2bed217a2af0ddcacafee9b4632c49b388390"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c184.check",
+  "sha256": "b252b442f7c392e17e2051e921bb719b375681ac185ffaea0bdaf050d9c48d6b"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c184.log",
+  "sha256": "a309ee40f26827f0b920a58ccc7b8cc626af03ca40a27043e0226416c5c86614"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c185.check",
+  "sha256": "0ef13802d86c00d3aa48167066cf353cceb067ddfdbd95ab8839a590ba1f2ef5"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c185.log",
+  "sha256": "623745bf4d48bbfd73b1a576a26329b76b983851e0335909eac56e972242a344"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c186.check",
+  "sha256": "3688294acffe2a072b0b037aa777d92644845fbfee556b0a630ae4ecc9cd32cb"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c186.log",
+  "sha256": "045969484fcb927362902c94def9599cb8c6f6f132b276385f09f8a2f0105756"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c187.check",
+  "sha256": "3e5c15a9b7b52d49fe9902e1bbbeef08e4b6b6684c32ff5847146f09e7a3bf8f"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c187.log",
+  "sha256": "8f02642a8d074ab430a85e4795cd2304933ac3d751ad0d6e988596b2a250bd6e"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c188.check",
+  "sha256": "497a15739850beef8c3b965e7d0708ef6c0d483ec6ffbedaeecdd9b8c172b128"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c188.log",
+  "sha256": "623745bf4d48bbfd73b1a576a26329b76b983851e0335909eac56e972242a344"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c189.check",
+  "sha256": "d02dd44e8ff9c5c56573cd739273ae999cc06bfa976b3eafe411e47f55682340"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c189.log",
+  "sha256": "b42e0a6b6ce11fe371614b0d37b0eae035e8f62df7a60acd03aa6e4472db45bf"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c190.check",
+  "sha256": "bac3980c260e98e18b337249cc1e6a33614fe36c46c042ad91f7ef7e2d1801c1"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c190.log",
+  "sha256": "dd865c9dd4a68320b0a3aa0ae5f149c93cdc0c541cc37d9e627279b07b72a1f0"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c191.check",
+  "sha256": "b4febed163a79453ee736cae414c52141320e2bb77d4f4e00235feb34e78067a"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c191.log",
+  "sha256": "0232aff820189f7458e16ebd34ea30ed416c50bd008ad677856ee4a4fda7772e"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c192.check",
+  "sha256": "d26ea14252a616b681c218134ec645314859419601d27a10c869524c364da761"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c192.log",
+  "sha256": "3925b40257fee3f3c6abd88321f365fe7e849f1b22f771eb0ce2eab45e2becb7"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c193.check",
+  "sha256": "aa39921f8234d4fa5513ef8a80904d8c0fc4f1f9c3bd2edb7689d456b4b20355"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c193.log",
+  "sha256": "a309ee40f26827f0b920a58ccc7b8cc626af03ca40a27043e0226416c5c86614"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c194.check",
+  "sha256": "e69c8f7e95993e0554e80f97df6f5df709df7d470a98127718511b430e18aee3"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c194.log",
+  "sha256": "28a43528eb8b6a1fafeb69af16711a9555174f3ffb855c951f6ad7d0f6f86266"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c195.check",
+  "sha256": "29fb74845415828ffc1002cef108893524e57e522f2c8b59a9f0a202f12840d0"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c195.log",
+  "sha256": "80938c968c61e81293ecc088bbba709bb9bf6c9a7f61708368932d813b562913"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c196.check",
+  "sha256": "96edb1cbd73e37ad81937311387d8f9bf4447d3e52c0dd501dac1cf325d21792"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c196.log",
+  "sha256": "28a43528eb8b6a1fafeb69af16711a9555174f3ffb855c951f6ad7d0f6f86266"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c197.check",
+  "sha256": "2cd3888ee49ad68cb4c3374604e07e19ab279a25045d247fdbf289e054c0910f"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c197.log",
+  "sha256": "80938c968c61e81293ecc088bbba709bb9bf6c9a7f61708368932d813b562913"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c198.check",
+  "sha256": "264ac96eb4acb308de48ba7af125020b7e6c443d4755e326fa3a8e0640c723c6"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c198.log",
+  "sha256": "80938c968c61e81293ecc088bbba709bb9bf6c9a7f61708368932d813b562913"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c199.check",
+  "sha256": "8bb8d9cb24281cbc821d03e465d8e9d7dccebc589f86e4dbfe674f4bbdfbf707"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c199.log",
+  "sha256": "045969484fcb927362902c94def9599cb8c6f6f132b276385f09f8a2f0105756"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c200.check",
+  "sha256": "17a39b5895065e3b36997a7d26545e72f81d6202d1f8b63d599b749446830f4d"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c200.log",
+  "sha256": "0cadea0e6cd989f5d01943f1d44da2ffe0a503e99d709000564eb35ab16641a6"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c201.check",
+  "sha256": "a61959663371319d868aeeb866b2ebd0b8d1c9b18b85e089e4bde2fdd3379638"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c201.log",
+  "sha256": "80938c968c61e81293ecc088bbba709bb9bf6c9a7f61708368932d813b562913"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c202.check",
+  "sha256": "e7f065068235cdf1d79ee626cbdf794c3af5f959657b5a483303a02dbe1fdd3d"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c202.log",
+  "sha256": "0cadea0e6cd989f5d01943f1d44da2ffe0a503e99d709000564eb35ab16641a6"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c203.check",
+  "sha256": "c41ada7256e64a6cb0aa5e8dcc2c895eadcac6ac496f3305ab49346cf3852fcf"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c203.log",
+  "sha256": "b42e0a6b6ce11fe371614b0d37b0eae035e8f62df7a60acd03aa6e4472db45bf"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c204.check",
+  "sha256": "246120a45ba04343e14d38567d038986876d6a5b58684791dd92374c715037bd"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c204.log",
+  "sha256": "93c3f2e74cb6e6aabacc3e0c7903521ea88178d627000e8353e174fe3c1f1d08"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c205.check",
+  "sha256": "468d8e2f9966f89aa16660e6e8f756580a41a55bb983648d8e3a1698437f05f3"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c205.log",
+  "sha256": "f2712245064f53c640b07773bd460e4e7e76745e213a6e34fa58433acaab945e"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c206.check",
+  "sha256": "d763b7791fa14739e18a9bf5b1e5083999ceef4d69d4b4e7382666b5814b512f"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c206.log",
+  "sha256": "8f02642a8d074ab430a85e4795cd2304933ac3d751ad0d6e988596b2a250bd6e"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c207.check",
+  "sha256": "ff3c5c9e7b5dbaeb8a481e0fa792a729a4becfcd31965a378325a7dafe42aaf5"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c207.log",
+  "sha256": "58176b57bc19fbd88b3e71f86435272272aa334c1ca7d9f5d8b69e15fea9c5ee"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c208.check",
+  "sha256": "dfde6c32b16429c6bd1480b421c7e861cceb9ada5a69b2dcead6f37a0b953d14"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c208.log",
+  "sha256": "3925b40257fee3f3c6abd88321f365fe7e849f1b22f771eb0ce2eab45e2becb7"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c209.check",
+  "sha256": "eb3b870b8d0c440b925d83ac19f278d45aeedefd364b99fe9ece584d182b8a6b"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c209.log",
+  "sha256": "0cadea0e6cd989f5d01943f1d44da2ffe0a503e99d709000564eb35ab16641a6"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c210.check",
+  "sha256": "f9ce51ddd9d02708f2b0a8ab23da61ced395d188ec36a4e30fe4d7a0998d8d56"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c210.log",
+  "sha256": "93c3f2e74cb6e6aabacc3e0c7903521ea88178d627000e8353e174fe3c1f1d08"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c211.check",
+  "sha256": "9531395390934edb1da83d8176582a42856619049fb3da83127731681eda5470"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c211.log",
+  "sha256": "09ddd55725a8c325eebcc3650698ca0419e7646c63f41973fccf2da3ec1cc37f"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c212.check",
+  "sha256": "e6540dd2c89facd0cf1fa5d4990f904c5403ba80e275730e35d69ea7ce9d07c3"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c212.log",
+  "sha256": "623745bf4d48bbfd73b1a576a26329b76b983851e0335909eac56e972242a344"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c213.check",
+  "sha256": "5ba7ebf11c0c4d7e79c7f23f7165ae577747edc8e86843c7da5049411be99c16"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c213.log",
+  "sha256": "81aac48c31dff4b71dd7db208b775c921b3cbd2efd4dd97f38b180addb0e8606"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c214.check",
+  "sha256": "afff0f3e4d785e43e3667f1b505bfb1bc1e1d34d87889ba30c9d7b9f49f96900"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c214.log",
+  "sha256": "8f02642a8d074ab430a85e4795cd2304933ac3d751ad0d6e988596b2a250bd6e"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c215.check",
+  "sha256": "7b4b7cc4d9651d53615d8120598f86e82249268ef9b4f15349d1a55c4c7e1106"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c215.log",
+  "sha256": "4f00a5d6977e2ca959bd92518041b79e421ee3b5297c9d74ab69fd738e453c16"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c216.check",
+  "sha256": "92fd57d81d420ad0df4f223c34e43db7b8184b9a085b525307f15789e4f48cf9"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c216.log",
+  "sha256": "8f02642a8d074ab430a85e4795cd2304933ac3d751ad0d6e988596b2a250bd6e"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c217.check",
+  "sha256": "554d5c620532a2579f6431934c8dff9d87d823038beb99998cfd8a1f6af6349d"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c217.log",
+  "sha256": "8f02642a8d074ab430a85e4795cd2304933ac3d751ad0d6e988596b2a250bd6e"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c218.check",
+  "sha256": "4403e94fb08798614623df9c26ab8a6e67546af559cb30295817d9463296fa3d"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c218.log",
+  "sha256": "77812d5cafcf9eb4aaad80ef3ee02dd1c252b98dae214b1c33ae25ef63a2937a"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c219.check",
+  "sha256": "9ea6501099375b915b449c5cdec41f2f46f362b42ed8065c95bb184692681a01"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c219.log",
+  "sha256": "dd865c9dd4a68320b0a3aa0ae5f149c93cdc0c541cc37d9e627279b07b72a1f0"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c220.check",
+  "sha256": "8c4fa33fa990014a40ff8bd7596cd7c27c605e179aea96759bb57eed6917733a"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c220.log",
+  "sha256": "4f00a5d6977e2ca959bd92518041b79e421ee3b5297c9d74ab69fd738e453c16"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c221.check",
+  "sha256": "1d9848ca1d50e42eaac05a63a204b649443b669edd7576fc2610fdea891f6f72"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c221.log",
+  "sha256": "50b59089d849f43a0bc150fb09285e743954178d7f9403b4411e809f32aea7b5"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c222.check",
+  "sha256": "fa59fed53997f1d14f5a076df7191488489a1c923fbc59577cec9066905cd0c7"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c222.log",
+  "sha256": "a309ee40f26827f0b920a58ccc7b8cc626af03ca40a27043e0226416c5c86614"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c223.check",
+  "sha256": "7c11ce1ddd151427a35602ec4ed85a2a4520b9f76824e2317d89240ce87f8cba"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c223.log",
+  "sha256": "0232aff820189f7458e16ebd34ea30ed416c50bd008ad677856ee4a4fda7772e"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c224.check",
+  "sha256": "728508592ea8081deb7bbec4335b32394b546e34b69198da9ec57dfa640afb03"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c224.log",
+  "sha256": "3925b40257fee3f3c6abd88321f365fe7e849f1b22f771eb0ce2eab45e2becb7"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c225.check",
+  "sha256": "a74228f09d0773f1530033614fddece0db31cd466c0b15e4d62b8db29eb9f9dd"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c225.log",
+  "sha256": "93c3f2e74cb6e6aabacc3e0c7903521ea88178d627000e8353e174fe3c1f1d08"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c226.check",
+  "sha256": "59284082648c8d9e14c4af910c76f0024b5417f5e610145b45fae825023e6d1c"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c226.log",
+  "sha256": "a309ee40f26827f0b920a58ccc7b8cc626af03ca40a27043e0226416c5c86614"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c227.check",
+  "sha256": "744adae7bf1345ee387ce80099c25ac2f901165110a4fb3ae6d2593aec322f5f"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c227.log",
+  "sha256": "bbb898b53e192dbadde17a0dae6f7ecaaff57a436ed8280dba36f1ab9d978a9d"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c228.check",
+  "sha256": "cd8c1ddf9fc0909ac745e07163c7dafe25fcf1b226bbe5ccee6003b50d313800"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c228.log",
+  "sha256": "28a43528eb8b6a1fafeb69af16711a9555174f3ffb855c951f6ad7d0f6f86266"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c229.check",
+  "sha256": "a6d2dfb8af6645d48129b90bffea500cb8991f8b0614091d0371c4890daf216f"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c229.log",
+  "sha256": "8f02642a8d074ab430a85e4795cd2304933ac3d751ad0d6e988596b2a250bd6e"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c230.check",
+  "sha256": "fe4668f1cc02c699e53d66d1c04a5cb0b350ccf7f19cf675f71edacb7f04c475"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c230.log",
+  "sha256": "a309ee40f26827f0b920a58ccc7b8cc626af03ca40a27043e0226416c5c86614"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c231.check",
+  "sha256": "1210888b0311a078ba309518cb5ca8368099b784bc14796166a8ff08b512e154"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c231.log",
+  "sha256": "4f00a5d6977e2ca959bd92518041b79e421ee3b5297c9d74ab69fd738e453c16"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c232.check",
+  "sha256": "eac14c02e448f24d2d9db352302ed87e29e2ffa450e6c81c509d301984c3c550"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c232.log",
+  "sha256": "8f02642a8d074ab430a85e4795cd2304933ac3d751ad0d6e988596b2a250bd6e"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c233.check",
+  "sha256": "5ed3dcd30ab8167c2330e1bb300b5eb5412f11b81a039efdc2cf4fd5c7ebe1ef"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c233.log",
+  "sha256": "0cadea0e6cd989f5d01943f1d44da2ffe0a503e99d709000564eb35ab16641a6"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c234.check",
+  "sha256": "550441ba876b8a883cd37e5ef32dda95485e84797d567e3595bd710a486fe2fb"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c234.log",
+  "sha256": "a309ee40f26827f0b920a58ccc7b8cc626af03ca40a27043e0226416c5c86614"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c235.check",
+  "sha256": "523d60e581db25f1c1d7e6fb1b97f8654e59d4cfada4f9e23f3481cb45a4b6a9"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c235.log",
+  "sha256": "045969484fcb927362902c94def9599cb8c6f6f132b276385f09f8a2f0105756"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c236.check",
+  "sha256": "9b418551ae5125266104c461fbe5cb5cc3653dc7a80a2cbffbcf1476135b534f"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c236.log",
+  "sha256": "93c3f2e74cb6e6aabacc3e0c7903521ea88178d627000e8353e174fe3c1f1d08"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c237.check",
+  "sha256": "e80dd300c402dc1dcbf1b3f6fbe2a4b032dea7ac6e1855be8bc93bbf5909b8ac"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c237.log",
+  "sha256": "65888653b501781b3604fcb5ad56ca8cbcb7e67362eba7eda24cb98e4bf46f90"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c238.check",
+  "sha256": "60c719a6a127c9eeb3604b890eee0edf3a308f3489be3298286aefbe89c7b517"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c238.log",
+  "sha256": "045969484fcb927362902c94def9599cb8c6f6f132b276385f09f8a2f0105756"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c239.check",
+  "sha256": "afbd28828aecc2a50cf87a13a6522e653739a79c93aa6b5c1278b398d6528bf1"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c239.log",
+  "sha256": "6f22dd5ca91f2d3909720a097a70e73d6d06d0012a3e7d53b3997a6998f09877"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c240.check",
+  "sha256": "e1e3f7fe429d2d4c95cf123cf26c4051da2dd5affa669e91e2b0c9d2037948b4"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c240.log",
+  "sha256": "0cadea0e6cd989f5d01943f1d44da2ffe0a503e99d709000564eb35ab16641a6"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c241.check",
+  "sha256": "dce115320814132ab7678f717251c0f2e9e754afa123f4a9a13998ecc31da108"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c241.log",
+  "sha256": "623745bf4d48bbfd73b1a576a26329b76b983851e0335909eac56e972242a344"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c242.check",
+  "sha256": "6d652e47090a1e65173b73c3f723effa6e64d9bb3d48402a877982a940c02d48"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c242.log",
+  "sha256": "77812d5cafcf9eb4aaad80ef3ee02dd1c252b98dae214b1c33ae25ef63a2937a"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c243.check",
+  "sha256": "0247fb5b86d0597b201ab2f2e917d1afe4d702db98cfad99cbc290a5d1f4f6cc"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c243.log",
+  "sha256": "d4917b4d640896c17826e8293da3549a7d5f75dee5fce0ffaae1d5bf6a500b3d"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c244.check",
+  "sha256": "ad851688b64f94e4780c0885688906cd01df0f948a00ec56c0b2f0cb98fdd03d"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c244.log",
+  "sha256": "80938c968c61e81293ecc088bbba709bb9bf6c9a7f61708368932d813b562913"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c245.check",
+  "sha256": "afc534e4b5f58571ebbe3d1915cdeaa301b65004bf2f61ee58286bbcdb4b9d0d"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c245.log",
+  "sha256": "81aac48c31dff4b71dd7db208b775c921b3cbd2efd4dd97f38b180addb0e8606"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c246.check",
+  "sha256": "c051df9cad7e43aec985f6a389c33ac78d44265c909f42bee1b2abf994298bf9"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c246.log",
+  "sha256": "623745bf4d48bbfd73b1a576a26329b76b983851e0335909eac56e972242a344"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c247.check",
+  "sha256": "8921ce868b4f99337ea4a4d1b13c01d9bd4f27dc1bd96229845b86597704078c"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c247.log",
+  "sha256": "a992c6b2c6727879f90ce3c7d31a6a293439ffc05c19a4e6adc54af81ab2dacf"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c248.check",
+  "sha256": "e9de8f213cdb0032e60b5e2aec8115759a2fed115f1d5547f8b0b0fceb2bc15b"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c248.log",
+  "sha256": "93c3f2e74cb6e6aabacc3e0c7903521ea88178d627000e8353e174fe3c1f1d08"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c249.check",
+  "sha256": "ee42a42b126084d0e2f6d98cbd3c135de8f831c29c68d14af5a1a238882b2801"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c249.log",
+  "sha256": "c53bd517d7602ac0150b16cfb6fb9abd863270cceb866c901cfd8621aeb1bcae"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c250.check",
+  "sha256": "9d5a8b98a83ecd400c1d0f661f82b8099990b5e31ef8ac2a94d57e5f31001e3c"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c250.log",
+  "sha256": "77812d5cafcf9eb4aaad80ef3ee02dd1c252b98dae214b1c33ae25ef63a2937a"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c251.check",
+  "sha256": "8a39c1acdc580209fd09beb5ca48387ad8fab19026c1eb8d6f7afc263ac91419"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c251.log",
+  "sha256": "a992c6b2c6727879f90ce3c7d31a6a293439ffc05c19a4e6adc54af81ab2dacf"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c252.check",
+  "sha256": "fd9067048ef2331050e015540eddf6ba9bc430e525b1a7f2efc67859a4a334e0"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c252.log",
+  "sha256": "bbb898b53e192dbadde17a0dae6f7ecaaff57a436ed8280dba36f1ab9d978a9d"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c253.check",
+  "sha256": "5e2c6903404b8b61b4c860176626a82596daef009cf88bfcab70f972d6d11257"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c253.log",
+  "sha256": "65888653b501781b3604fcb5ad56ca8cbcb7e67362eba7eda24cb98e4bf46f90"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c254.check",
+  "sha256": "83c2cf2af7d36d0e75e6b44cc826eeca36acaf1071f6c6641da98cf05f7bd523"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c254.log",
+  "sha256": "93c3f2e74cb6e6aabacc3e0c7903521ea88178d627000e8353e174fe3c1f1d08"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c255.check",
+  "sha256": "b0d62e9047d81b944f5c823c406cb148213991dd874e181b92397b1fc9be0eed"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c255.log",
+  "sha256": "50b59089d849f43a0bc150fb09285e743954178d7f9403b4411e809f32aea7b5"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c256.check",
+  "sha256": "54b18e3fa895c309a71df8a84f2d1f22cc8d90fdec863b839e6f4212ab74fb4a"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c256.log",
+  "sha256": "29147f896b859b6db86ba849ec693aa62a7b3e9cc361db67b1cc816f804ddbf7"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c257.check",
+  "sha256": "28ed55c3c0d36a3456c6d7651114937605e1778bee4b932a948b7c512f17bc02"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c257.log",
+  "sha256": "28a43528eb8b6a1fafeb69af16711a9555174f3ffb855c951f6ad7d0f6f86266"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c258.check",
+  "sha256": "7927f4973308a9724167def044d4b08a8045a1ae81643913791c8d37ed6b3dd5"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c258.log",
+  "sha256": "28a43528eb8b6a1fafeb69af16711a9555174f3ffb855c951f6ad7d0f6f86266"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c259.check",
+  "sha256": "1756812f7c2d3218b014f55d613e8626dac4b5d2fef7ba170a9efbc97c19aa0d"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c259.log",
+  "sha256": "28a43528eb8b6a1fafeb69af16711a9555174f3ffb855c951f6ad7d0f6f86266"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c260.check",
+  "sha256": "9808fbedfa7d31f9f9366488a392bf40a416eda4ca9d4f2e064be48ff3c8f1a2"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c260.log",
+  "sha256": "35c4bd56d4eb8aa79ebf29ef0fac0e265dda858451846b63fa9fbadb5ac3a8c3"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c261.check",
+  "sha256": "6b7c23fc608a35984168419efc1ac02e0439a1084dd474bcb9926ed27e3b8177"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c261.log",
+  "sha256": "a309ee40f26827f0b920a58ccc7b8cc626af03ca40a27043e0226416c5c86614"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c262.check",
+  "sha256": "036851105a07909bd288df30d7c3b4848bcef9dec014326a1331594db77f7307"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c262.log",
+  "sha256": "28a43528eb8b6a1fafeb69af16711a9555174f3ffb855c951f6ad7d0f6f86266"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c263.check",
+  "sha256": "11fbc9b9ed8c774c5e3537cd384ce3dcec6ae6b909e0650356a0acf76ccc0888"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c263.log",
+  "sha256": "80938c968c61e81293ecc088bbba709bb9bf6c9a7f61708368932d813b562913"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c264.check",
+  "sha256": "1e1dbe86b559b7b952f004d86bbd840c7e6f8802b003c03f13bf808932ad1f8f"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c264.log",
+  "sha256": "a309ee40f26827f0b920a58ccc7b8cc626af03ca40a27043e0226416c5c86614"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c265.check",
+  "sha256": "f23b986542f3d6a532ec78bde18ccaef31d65bf78323d6fbcadd5d4e51d4428e"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c265.log",
+  "sha256": "28a43528eb8b6a1fafeb69af16711a9555174f3ffb855c951f6ad7d0f6f86266"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c266.check",
+  "sha256": "6f24043946541b04e05ef54a8c5838ccb526fbf625faa4f31b662270a42108be"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c266.log",
+  "sha256": "a309ee40f26827f0b920a58ccc7b8cc626af03ca40a27043e0226416c5c86614"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c267.check",
+  "sha256": "bba3beb21e52c5016e7cf7d1032c85262207bce0a52216c5d3371e9d92929ade"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c267.log",
+  "sha256": "93c3f2e74cb6e6aabacc3e0c7903521ea88178d627000e8353e174fe3c1f1d08"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c268.check",
+  "sha256": "c333aa91cd4ab1cbf3735c302953e81e138b0c4f75ab97b091651d1d020b0577"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c268.log",
+  "sha256": "93c3f2e74cb6e6aabacc3e0c7903521ea88178d627000e8353e174fe3c1f1d08"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c269.check",
+  "sha256": "0d7ebe3e7252f1b565df155d37957649dfa09fbab6a71927d0a1c27f3e6b8724"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c269.log",
+  "sha256": "8f02642a8d074ab430a85e4795cd2304933ac3d751ad0d6e988596b2a250bd6e"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c270.check",
+  "sha256": "1acfbb4072ba77b01b64d34a70eb4946b1f3b56dcec6797f45a78596fd41bfa7"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c270.log",
+  "sha256": "93c3f2e74cb6e6aabacc3e0c7903521ea88178d627000e8353e174fe3c1f1d08"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c271.check",
+  "sha256": "2504d5aac9502892e3bfae818d70699f3bf6c53ff29c77f53b2f25d341c4ce7b"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c271.log",
+  "sha256": "35c4bd56d4eb8aa79ebf29ef0fac0e265dda858451846b63fa9fbadb5ac3a8c3"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c272.check",
+  "sha256": "66e5d6f7d1a7cc109820f34c53aa6be2617374f2429906c40429aad53ea9c1ef"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c272.log",
+  "sha256": "29147f896b859b6db86ba849ec693aa62a7b3e9cc361db67b1cc816f804ddbf7"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c273.check",
+  "sha256": "d7a6525968a368c2015b28f024aca612005833fad7c9b54ae8a6ed6519265bf5"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c273.log",
+  "sha256": "28a43528eb8b6a1fafeb69af16711a9555174f3ffb855c951f6ad7d0f6f86266"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c274.check",
+  "sha256": "2619fc910cf63e36460f703f2bfb2ca268aef3600ff4e61b93ebd9d3af0678c1"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c274.log",
+  "sha256": "a309ee40f26827f0b920a58ccc7b8cc626af03ca40a27043e0226416c5c86614"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c275.check",
+  "sha256": "f6fa25e765e5c6f6bc67091024f4602b55c6d2cac8f5f12d7217fe02a259f8cd"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c275.log",
+  "sha256": "93c3f2e74cb6e6aabacc3e0c7903521ea88178d627000e8353e174fe3c1f1d08"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c276.check",
+  "sha256": "fd6776aa1f30074714e18a02d7c0d60925c4e05cc273a43d48b69ee334ec55fd"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c276.log",
+  "sha256": "a309ee40f26827f0b920a58ccc7b8cc626af03ca40a27043e0226416c5c86614"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c277.check",
+  "sha256": "7535885336fe46290b3ada506fd031be4c9e325d317214aa01defee4381affe8"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c277.log",
+  "sha256": "0cadea0e6cd989f5d01943f1d44da2ffe0a503e99d709000564eb35ab16641a6"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c278.check",
+  "sha256": "2f521bf184c069004597cd51eee4e0e3d5e8a037fe6b0ad7346c9df10ed04d10"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c278.log",
+  "sha256": "93c3f2e74cb6e6aabacc3e0c7903521ea88178d627000e8353e174fe3c1f1d08"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c279.check",
+  "sha256": "b62462dbc1e6989bcd266aea6aca2c99e267a7d771166bf2ba96768777523b49"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c279.log",
+  "sha256": "623745bf4d48bbfd73b1a576a26329b76b983851e0335909eac56e972242a344"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c280.check",
+  "sha256": "ae773833a29ad3b44ed66b982aa173cdc7aeb279775bea756d5664041d2a355f"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c280.log",
+  "sha256": "a309ee40f26827f0b920a58ccc7b8cc626af03ca40a27043e0226416c5c86614"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c281.check",
+  "sha256": "5df37a60238a9f9035d3f7d99108ed1a57891573085dfe858fd91f49b52fd71f"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c281.log",
+  "sha256": "a309ee40f26827f0b920a58ccc7b8cc626af03ca40a27043e0226416c5c86614"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c282.check",
+  "sha256": "8f3f723b466370decf3c2210c70e79cae33a302ad097b3776af35ceb5cd390d6"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c282.log",
+  "sha256": "a309ee40f26827f0b920a58ccc7b8cc626af03ca40a27043e0226416c5c86614"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c283.check",
+  "sha256": "4ec44346fb7e77a6e529b2f957b5afec246adc3ed88a2b4b64b66705c9f605ec"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c283.log",
+  "sha256": "80938c968c61e81293ecc088bbba709bb9bf6c9a7f61708368932d813b562913"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c284.check",
+  "sha256": "0f9c5d988c6f9fa41ca1311d1c0aa60a4f62fd4a6fbb881468fade321bd36235"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c284.log",
+  "sha256": "a309ee40f26827f0b920a58ccc7b8cc626af03ca40a27043e0226416c5c86614"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c285.check",
+  "sha256": "edfff1a5194fcddf49f78aef2b62963ea577153bc276ce6e436271acfaacab2b"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c285.log",
+  "sha256": "623745bf4d48bbfd73b1a576a26329b76b983851e0335909eac56e972242a344"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c286.check",
+  "sha256": "db24d8ff34fce4d31b54b176c88ad170a2acdf4204c7bd1808ac9b251b39118b"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c286.log",
+  "sha256": "80938c968c61e81293ecc088bbba709bb9bf6c9a7f61708368932d813b562913"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c287.check",
+  "sha256": "c61fb4314fe7edf91094cd95a7972343523416395c74676ddecd6a72aac73699"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c287.log",
+  "sha256": "0fbf1233b4999c9e66a37b3461d1c3176e341116e495daccaa269d0533e238cf"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c288.check",
+  "sha256": "9b3847560ebd2163c3bda08e4daacb17b46e42a6e8b8b14286ea1eb7bc9c86a0"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c288.log",
+  "sha256": "a309ee40f26827f0b920a58ccc7b8cc626af03ca40a27043e0226416c5c86614"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c289.check",
+  "sha256": "ad8bd92f53646557178a10afc8f3d018ea79284b1c132215fb0679814ce87600"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c289.log",
+  "sha256": "a309ee40f26827f0b920a58ccc7b8cc626af03ca40a27043e0226416c5c86614"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c290.check",
+  "sha256": "99d4d6dba1fdbcb5d326ce79b41bd9453e6feedebb003ac286780ce270320db8"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c290.log",
+  "sha256": "0cadea0e6cd989f5d01943f1d44da2ffe0a503e99d709000564eb35ab16641a6"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c291.check",
+  "sha256": "7265782dcc1e507a8958298d0ebfca7a48a265bfbafd55ed8a0bcb32d6fd1ca6"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c291.log",
+  "sha256": "623745bf4d48bbfd73b1a576a26329b76b983851e0335909eac56e972242a344"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c292.check",
+  "sha256": "9eaf22d9547d1f525149b0c6556d05f32d6c38283c06dc9fc04cd1be6d3c0348"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c292.log",
+  "sha256": "28a43528eb8b6a1fafeb69af16711a9555174f3ffb855c951f6ad7d0f6f86266"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c293.check",
+  "sha256": "049aa42361cd8667204ec56512c84eb445fa3aedc58378c3471cc53b363d4cda"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c293.log",
+  "sha256": "0cadea0e6cd989f5d01943f1d44da2ffe0a503e99d709000564eb35ab16641a6"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c294.check",
+  "sha256": "8dd19b56177094db0b8defd8cb19af9db99d4c876c3921aacfae4bacb7ba27bb"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c294.log",
+  "sha256": "0cadea0e6cd989f5d01943f1d44da2ffe0a503e99d709000564eb35ab16641a6"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c295.check",
+  "sha256": "d8b873b10df56da1ae276d7d07817838b4f0d19fffc4d2ae592bbdb151fad2d9"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c295.log",
+  "sha256": "93c3f2e74cb6e6aabacc3e0c7903521ea88178d627000e8353e174fe3c1f1d08"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c296.check",
+  "sha256": "81db14f10f1b710053a00110fb2bc04d28ae3813921e6d4da1d3809fde343d79"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c296.log",
+  "sha256": "a309ee40f26827f0b920a58ccc7b8cc626af03ca40a27043e0226416c5c86614"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c297.check",
+  "sha256": "a56ed91f77b9d53a0c8d62f669d8fdc790c1ed6ee1eab09c2caa14ac86d397c8"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c297.log",
+  "sha256": "a309ee40f26827f0b920a58ccc7b8cc626af03ca40a27043e0226416c5c86614"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c298.check",
+  "sha256": "e64ce8774ed96df0325dec5038959ad63fd7b882968cd5f016b7a8c9600ad936"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c298.log",
+  "sha256": "0cadea0e6cd989f5d01943f1d44da2ffe0a503e99d709000564eb35ab16641a6"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c299.check",
+  "sha256": "a3ed2ca7cb730b9eeb1c8c9595d6c895792c7f05013d930b4ac787fcc2cf988c"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c299.log",
+  "sha256": "bbb898b53e192dbadde17a0dae6f7ecaaff57a436ed8280dba36f1ab9d978a9d"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c300.check",
+  "sha256": "478344cbe56f06bc64dfbc98b825ffc72640ed649c34866a8eea820f34babe9d"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c300.log",
+  "sha256": "0cadea0e6cd989f5d01943f1d44da2ffe0a503e99d709000564eb35ab16641a6"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c301.check",
+  "sha256": "50f669fb8ac17fb4471bc46aa86610cb5336922dd6f19527a8eb27fd69d3c759"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c301.log",
+  "sha256": "77812d5cafcf9eb4aaad80ef3ee02dd1c252b98dae214b1c33ae25ef63a2937a"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c302.check",
+  "sha256": "7465782c21abf9e14cefeede3b2d7b30d44db6245e47377c585f6e00c5b34bd0"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c302.log",
+  "sha256": "93c3f2e74cb6e6aabacc3e0c7903521ea88178d627000e8353e174fe3c1f1d08"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c303.check",
+  "sha256": "8efdbd58ea8ce476c9a3969b4223cfc6f840658fd116665c8a8d533882a68224"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c303.log",
+  "sha256": "623745bf4d48bbfd73b1a576a26329b76b983851e0335909eac56e972242a344"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c304.check",
+  "sha256": "07230cb7621f3107389a75fcba78066af8e21d3c1e36d9c23e7ca8c6d1a1e893"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c304.log",
+  "sha256": "0cadea0e6cd989f5d01943f1d44da2ffe0a503e99d709000564eb35ab16641a6"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c305.check",
+  "sha256": "cdc3d4f35e4693f7d7424a664d82781a3a4e238d0a806e84fc619cf3e6cad845"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c305.log",
+  "sha256": "93c3f2e74cb6e6aabacc3e0c7903521ea88178d627000e8353e174fe3c1f1d08"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c306.check",
+  "sha256": "6459097b3cc6754fa2d33a86ecb835ff41bc7c1f7c0da9a2b6e5827a1254554a"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c306.log",
+  "sha256": "a309ee40f26827f0b920a58ccc7b8cc626af03ca40a27043e0226416c5c86614"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c307.check",
+  "sha256": "edfbf222b8e946febc897fb3364e6aaa6688c2080aa12b23e0a8bcfb3a3ff5f6"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c307.log",
+  "sha256": "35c4bd56d4eb8aa79ebf29ef0fac0e265dda858451846b63fa9fbadb5ac3a8c3"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c308.check",
+  "sha256": "1dcf98954c670d547e3b12677ba35a07c464caa0d284f15458e991dd470209bd"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c308.log",
+  "sha256": "80938c968c61e81293ecc088bbba709bb9bf6c9a7f61708368932d813b562913"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c309.check",
+  "sha256": "4e32643735198297f55514d66052e92b21de01ddaec8362f0c4d4b2ffb78a10b"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c309.log",
+  "sha256": "77812d5cafcf9eb4aaad80ef3ee02dd1c252b98dae214b1c33ae25ef63a2937a"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c310.check",
+  "sha256": "60e628adf101d5bbcaa41bd8feb437bac2525a227f19444893decb1f6b0fc09d"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c310.log",
+  "sha256": "81aac48c31dff4b71dd7db208b775c921b3cbd2efd4dd97f38b180addb0e8606"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c311.check",
+  "sha256": "6e4ca93e1cf3739a6fce1b2aa9f22b6a7e5e81441dd3ff1aeb6a1f271532a2c2"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c311.log",
+  "sha256": "d4917b4d640896c17826e8293da3549a7d5f75dee5fce0ffaae1d5bf6a500b3d"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c312.check",
+  "sha256": "fc95a55ad190a417c13ba9ece066146abd22356c65961b4fe02507339869720b"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c312.log",
+  "sha256": "8f02642a8d074ab430a85e4795cd2304933ac3d751ad0d6e988596b2a250bd6e"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c313.check",
+  "sha256": "f03a16d3aa95248c51ae544785ba93aff6dabab33f1f4fd066db710ac77a02f4"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c313.log",
+  "sha256": "623745bf4d48bbfd73b1a576a26329b76b983851e0335909eac56e972242a344"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c314.check",
+  "sha256": "f87a7d8ecb7ef590b5d712b0a533e9cbc13fe7af8a8574ebd15f512631bad537"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c314.log",
+  "sha256": "045969484fcb927362902c94def9599cb8c6f6f132b276385f09f8a2f0105756"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c315.check",
+  "sha256": "66f5609d124829171dc1ed45f49fba26ab0cc925ba2fa4d322f741094805016e"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c315.log",
+  "sha256": "045969484fcb927362902c94def9599cb8c6f6f132b276385f09f8a2f0105756"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c316.check",
+  "sha256": "39b04c3364608556999987f57bf203cf8b2b7d1c2cc7ec80030d84990dadbc4e"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c316.log",
+  "sha256": "6ddef474aad3e48708d733fe16efb76c6c515cece55ecf7e600ed1ddb6555cc1"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c317.check",
+  "sha256": "7cc73ba7a41a1e6925a4d7c81746a3123b29a2c018202aed22733b7d4e2cb851"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c317.log",
+  "sha256": "cf46bb9bff7f169783669663dbcc42462682ee4215e60109d2133db036e906ba"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c318.check",
+  "sha256": "52058b0502c15177680c02ca09e15d54ca70cb6757ef462a0b9fdb71d719e234"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c318.log",
+  "sha256": "81aac48c31dff4b71dd7db208b775c921b3cbd2efd4dd97f38b180addb0e8606"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c319.check",
+  "sha256": "deb7d34be7542996c5e74927618fe1bf8b625beff7bdd582a2cfd9109d8eb307"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/c319.log",
+  "sha256": "577bd4407d1b7906acf0e639e0baab665923940ebd6574eea7f14c03df194d13"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes/list.txt",
+  "sha256": "027c47c28dbec8e81024caed1dfb0cf9a3f59f11520e6858ae55b8f442584fee"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes_e.out",
+  "sha256": "682fc2688b7b072320ad08d767ed68dd4879a41d2193ed90275b3a308aade476"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/cubes_e.py",
+  "sha256": "a98e41e3058a3958152bf560951a276b0a2d03db4137c01803380bf25d45ef03"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/enc552.py",
+  "sha256": "52ceb45f56dfbb201e62add56bd5b3cc9966f548571531b4868db2760456ff6c"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/enc552b.py",
+  "sha256": "73ea22cf5e888e19064862a123ed67f2b126b7226f9366c0a94d1131da1741d5"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/enc552c.py",
+  "sha256": "103b9d8b0836a0ce4fa07948254881d8e299310cf2866c221433c49f71510852"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/enc552d.py",
+  "sha256": "b3ae5e3945cde4195e03cf325e6bbd4a894be341a9a98dd0f6955f61d0f09771"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/enc552e.py",
+  "sha256": "555858a5d3ec0072fac0bd12c415fe299714c5abbea2af958cb477e3485f0193"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/receipts.tgz",
+  "sha256": "f27b0f99505f99e6588fa4e173a5a4706f60235b579b56d0f8e99acc2494c39a"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/receipts_sha256.txt",
+  "sha256": "32a47fd73117f20ec9ca7bdd50b7470615817198221af1afbd5c6d789f590ec5"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/run_box.sh",
+  "sha256": "4577f84f37207f80177c189d7cdd503cb059841db84b306b7e27ba7ea0f2828c"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/run_box_b.sh",
+  "sha256": "c7bb0dcf76501d1c2568f66bacfefca678a3dbfed30e0b7a607123fad9076bab"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/run_box_c.sh",
+  "sha256": "2fb9f0913bd15c026d06bd79e066a554de2b8e72804862fcfdd5b8edf2c71356"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/run_box_d.sh",
+  "sha256": "2ca85d72b5363499cf1d19d78cbc9bbee3c8e6d30430329e048f7ee5fa7b3505"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/run_box_e.sh",
+  "sha256": "afd16ec198ce7c1f84150a6ad754dedea9ca51db59ed650b613fbcb99e20e1c4"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/runs/43_37_6.enc.txt",
+  "sha256": "e27cd32fb1fe63e594fcc856403d1251d1949df664d9c2f0b4dbd86ead4a66ab"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/runs/43_37_6.log",
+  "sha256": "ec49668409aa083ccd72b2ccbece7381309ea29f0848635e02121146084a347c"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/runs/43_37_7.enc.txt",
+  "sha256": "87c201d7c804a4314aa7e07ab21519618c31f55a5c000041e78472174ef27929"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/runs/43_37_7.log",
+  "sha256": "a0885e0cd7fa8bb63d410182bd9df6d92e540860af51a1bc2e4ca47dfe0a1496"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/runs/43_37_8.enc.txt",
+  "sha256": "b80a78797a0afc9a2b1817929b6d220d8816a7b3b759ea5083ea150012f9c6e1"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/runs/43_37_8.log",
+  "sha256": "ec49668409aa083ccd72b2ccbece7381309ea29f0848635e02121146084a347c"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/runs/44_37_7.dratcheck.txt",
+  "sha256": "d8055bf7b835f409175195c011686594ca2e800df8564fcd057c46dba9fd622d"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/runs/44_37_7.enc.txt",
+  "sha256": "496c7671a32ceb667ee364e069fe5e9d5d39f05310c57b948f1dcb0b62b56316"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/runs/44_37_7.log",
+  "sha256": "f4f40cc7e48ff335f597e7df05cb3a01be0afb10d5a44e3dfe55c8b9354ca8f2"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/runs/44_38_6.enc.txt",
+  "sha256": "914857d17ad393a83ded0e944ebffe9fd3e1897dfd9c1738a7ef58fa2d024541"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/runs/44_38_6.log",
+  "sha256": "74eedc665b4f9bdec0873845e9e0d59eda0b3f25180b29a4f2bf04f03dd4b44c"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/runs/44_38_7.enc.txt",
+  "sha256": "88bab1c655a97ab8b2869295f4b45597088e2efc9765ea292151085499c5e711"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/runs/44_38_7.log",
+  "sha256": "652f73f37b272ee4e3a981303f6ccb286aa74405aee999a6145f16e5b5ddda45"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/runs/44_38_8.enc.txt",
+  "sha256": "2470c062f78eb9fa36645941e69885d03c3dcf0aa3d7ff6c491cbd0f3e556655"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/runs/44_38_8.log",
+  "sha256": "8f2bb66ebcb9a983ba4d195cc08eddbc7a8472058ec662fc93aa839b5d99a33b"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/runs/46_39_7.enc.txt",
+  "sha256": "71e1bfade4407d580922eaa4e7db94ded996e8310d3326f46bcd53d22f507fd1"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/runs/46_39_7.log",
+  "sha256": "e0279d0c13e8fd14e4d7cbbcb8e6175e3a1d297d73283f264141bcf7e5512648"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/runs/b_44_37_7_3.enc.txt",
+  "sha256": "dbca035b6476ecc5e96e8d12ffa5378e5eac7a56f44833f4f6d7a5aebd43ab09"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/runs/b_44_37_7_3.log",
+  "sha256": "f4f40cc7e48ff335f597e7df05cb3a01be0afb10d5a44e3dfe55c8b9354ca8f2"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/runs/b_46_39_7_2.dratcheck.txt",
+  "sha256": "4b4d70c6c7f1ecf1bf07bd38825ed6e851ebdc42a0462cc035ef52fb9621b425"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/runs/b_46_39_7_2.enc.txt",
+  "sha256": "c1b3ae11dce5a3f1d95d848ea1946d53ccb8642835e97eac7b6b020d3e1e7eca"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/runs/b_46_39_7_2.log",
+  "sha256": "f4f40cc7e48ff335f597e7df05cb3a01be0afb10d5a44e3dfe55c8b9354ca8f2"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/runs/b_46_39_7_3.enc.txt",
+  "sha256": "fef6f06f1e246a4a79cc464a47e388e1e464afe4da2281f6625bf623ffa03457"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/runs/b_46_39_7_3.log",
+  "sha256": "49fba1916eaeb6cca2c1cb8bb1cdb3de32469448db4dbddb78cc5b9ec762b327"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/runs/c_46_39_7_3_6.enc.txt",
+  "sha256": "571587cfa190899b5e840b16f33ea5f83cf3e5fb4ebce624caa3d937d31d3ceb"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/runs/c_46_39_7_3_6.log",
+  "sha256": "cdd97d6a18f03cf8e7da88f43277ed5f44b95b30fac49cead757bd61948e1b68"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/runs/d_44_37_7_3_6.enc.txt",
+  "sha256": "f367667f09d2a936565568ee424067b50487ed892973b353780551a2af82c977"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/runs/d_44_37_7_3_6.log",
+  "sha256": "f4f40cc7e48ff335f597e7df05cb3a01be0afb10d5a44e3dfe55c8b9354ca8f2"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/runs/d_46_39_7_3_6.enc.txt",
+  "sha256": "46c2ea3998da018e0cb82286b066fe0e74936bb08beed2cb250d12397b0b627a"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/runs/d_46_39_7_3_6.log",
+  "sha256": "68a76f80148eeeefb8ef4bffffaf5be21c341366bcd84fd458236a726622d55f"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/runs/e_46_39_7_3_6.enc.txt",
+  "sha256": "aa76ce85b5b74ed0204ab60334af36209f2b2519a7355aa324ad34de2eab5eea"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/runs/e_46_39_7_3_6.log",
+  "sha256": "c92db2d419b4ba2d943dfc1663d91755ec483ddf850c46a84f0ae0d344e0c80c"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/runs/w_43_37_7.edges",
+  "sha256": "66cf966b3e8978973c9e1f3e499a12fd6dff0e7751de2261eaadc3766c11de8d"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/runs/w_44_38_6.edges",
+  "sha256": "054b7bda902f6154129b997b6e8d4f9f3397312fba9e340748d944a5a71f5a0b"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/runs/w_44_38_7.edges",
+  "sha256": "7c70c80a42da07483819aa0a611c6039df850a49aa83c32e69f1608c2b234008"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/runs/w_44_38_8.edges",
+  "sha256": "26c16123578dd061c5be1acbd890767c42cba17808a64e84cd2f977d1d824a5e"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/verify_cubes.out",
+  "sha256": "19f0a6c8316b14303a6e39b4dfd52232c32a4a6b8bcae5dff414cf5200c5716f"
+ },
+ {
+  "path": "oracle/evidence/deep-552/box_receipts/verify_cubes.py",
+  "sha256": "d032b6e0a3b04e88907a59bd6aec2505793f3200a582b2d9cc4d8654ca6dc216"
+ },
+ {
+  "path": "oracle/evidence/deep-552/boza_2409.12770.txt",
+  "sha256": "2cc415efe1f5a60845f30d8e5abc2e6a833c4d0d0bdae17fee9205702b139280"
+ },
+ {
+  "path": "oracle/evidence/deep-552/check_cover.py",
+  "sha256": "a7ba2d57a017eb71c86bb7ec0486d1b6d6579bc6caaf8e3b07c10eb7178bf810"
+ },
+ {
+  "path": "oracle/evidence/deep-552/check_cover.txt",
+  "sha256": "f70ff8d89023f289d6ceba77e0275c57f715e5f50182e58f301d7bce0068d1ab"
+ },
+ {
+  "path": "oracle/evidence/deep-552/check_witness.py",
+  "sha256": "2f46b34e832dc26fc806b22fdb0e013d96f17cfb9deb20f22690c2a5fdd55570"
+ },
+ {
+  "path": "oracle/evidence/deep-552/check_witness_n39_N45.txt",
+  "sha256": "55e573183be1ea23868101b5d01632ff2f56a1e0ab771725c438a2213ad44c7f"
+ },
+ {
+  "path": "oracle/evidence/deep-552/cubes_e.py",
+  "sha256": "a98e41e3058a3958152bf560951a276b0a2d03db4137c01803380bf25d45ef03"
+ },
+ {
+  "path": "oracle/evidence/deep-552/decode.py",
+  "sha256": "4dd0e2654b74edd9372ad09f7df32a3032419a11e6e98cc4330d1221ef672375"
+ },
+ {
+  "path": "oracle/evidence/deep-552/enc552.py",
+  "sha256": "52ceb45f56dfbb201e62add56bd5b3cc9966f548571531b4868db2760456ff6c"
+ },
+ {
+  "path": "oracle/evidence/deep-552/enc552b.py",
+  "sha256": "73ea22cf5e888e19064862a123ed67f2b126b7226f9366c0a94d1131da1741d5"
+ },
+ {
+  "path": "oracle/evidence/deep-552/enc552c.py",
+  "sha256": "103b9d8b0836a0ce4fa07948254881d8e299310cf2866c221433c49f71510852"
+ },
+ {
+  "path": "oracle/evidence/deep-552/enc552d.py",
+  "sha256": "b3ae5e3945cde4195e03cf325e6bbd4a894be341a9a98dd0f6955f61d0f09771"
+ },
+ {
+  "path": "oracle/evidence/deep-552/enc552e.py",
+  "sha256": "555858a5d3ec0072fac0bd12c415fe299714c5abbea2af958cb477e3485f0193"
+ },
+ {
+  "path": "oracle/evidence/deep-552/lean/R552Blocks.lean",
+  "sha256": "457b7dac192682938118025024b04fd0fb86355dcb95709d97d9d4149d80326f"
+ },
+ {
+  "path": "oracle/evidence/deep-552/lean/R552BlocksBody.lean",
+  "sha256": "c2f2aa1e5dbff9437fa6a72681572e57399e49bf1d7cdeb78b9d72c39f048f4c"
+ },
+ {
+  "path": "oracle/evidence/deep-552/lean/R552Count.lean",
+  "sha256": "1c8e6adcc1aba58bfab406f25b0a4747006a35de1f373aee83c6fd58f336fb92"
+ },
+ {
+  "path": "oracle/evidence/deep-552/lean/R552Count.log",
+  "sha256": "06d61057f6a229d55aa9f006c85347441133d32d8e5e04eb092450beb086d177"
+ },
+ {
+  "path": "oracle/evidence/deep-552/lean/R552Cover.lean",
+  "sha256": "c9ff22f8c3444c0b98afc72e31d35965347307bdf7d6119824b641468fa92543"
+ },
+ {
+  "path": "oracle/evidence/deep-552/lean/R552Lower.lean",
+  "sha256": "41cec00963e96a65ed75aeef3b35830c92e6701a8c168280855da0f1ab934a1e"
+ },
+ {
+  "path": "oracle/evidence/deep-552/lean/R552Lower.tmpl",
+  "sha256": "1eec58f486e72c979c2b9b30c27a1971b8d813673bb0bbf2e8f80be8597980ab"
+ },
+ {
+  "path": "oracle/evidence/deep-552/lean/R552Lower_attempt1.log",
+  "sha256": "36bfb46b13c766e6c42fbe8c6eeb6082880806a44378ffc0688637ebc9b90d76"
+ },
+ {
+  "path": "oracle/evidence/deep-552/lean/R552_blocks.log",
+  "sha256": "c31f97c9f4df76cd4ea36a636519d7d899e48308f487c97a5755853b8fae8a47"
+ },
+ {
+  "path": "oracle/evidence/deep-552/lean/R552_cover.log",
+  "sha256": "5c43176d95a8cae222fbff45e1eedff4ff68176d6423a861cff8c9318916be23"
+ },
+ {
+  "path": "oracle/evidence/deep-552/lean/R552_lower3.log",
+  "sha256": "f9922a65810f710b2bc85fe967d744cb31016878c5d3512b530dee60a96b97d2"
+ },
+ {
+  "path": "oracle/evidence/deep-552/lean/gen_cover.py",
+  "sha256": "1783d36e290dc25c24bbd823bfd980c0c61de437775e30c88433dc9f0028aef4"
+ },
+ {
+  "path": "oracle/evidence/deep-552/lean/gen_lower.py",
+  "sha256": "a1759fbad02d95b61892b81b3e09ef0eaa5dbb51674740341a1af5c85e1414bf"
+ },
+ {
+  "path": "oracle/evidence/deep-552/polarity_lower.py",
+  "sha256": "547ee685bb24f96f5acc3035dcb8a99a15f9b4daec5cfa5011c6fddd0031468e"
+ },
+ {
+  "path": "oracle/evidence/deep-552/polarity_search.py",
+  "sha256": "eb264182fc0354c7e0b489d1b513fab2da6204782204be6040cfcbca53830ebc"
+ },
+ {
+  "path": "oracle/evidence/deep-552/question_lock_552.json",
+  "sha256": "f1dfa9601519e0880b6d275c650a8a5bf742d2094072d40d9f91e2ce863fd546"
+ },
+ {
+  "path": "oracle/evidence/deep-552/run_box.sh",
+  "sha256": "4577f84f37207f80177c189d7cdd503cb059841db84b306b7e27ba7ea0f2828c"
+ },
+ {
+  "path": "oracle/evidence/deep-552/run_box_b.sh",
+  "sha256": "c7bb0dcf76501d1c2568f66bacfefca678a3dbfed30e0b7a607123fad9076bab"
+ },
+ {
+  "path": "oracle/evidence/deep-552/run_box_c.sh",
+  "sha256": "2fb9f0913bd15c026d06bd79e066a554de2b8e72804862fcfdd5b8edf2c71356"
+ },
+ {
+  "path": "oracle/evidence/deep-552/run_box_d.sh",
+  "sha256": "2ca85d72b5363499cf1d19d78cbc9bbee3c8e6d30430329e048f7ee5fa7b3505"
+ },
+ {
+  "path": "oracle/evidence/deep-552/run_box_e.sh",
+  "sha256": "afd16ec198ce7c1f84150a6ad754dedea9ca51db59ed650b613fbcb99e20e1c4"
+ },
+ {
+  "path": "oracle/evidence/deep-552/test_enc_c.py",
+  "sha256": "0f72082243a89aa861e88fe30bbfc15134bc5718c3a3375f845c0075e8d3f005"
+ },
+ {
+  "path": "oracle/evidence/deep-552/verify_cubes.py",
+  "sha256": "d032b6e0a3b04e88907a59bd6aec2505793f3200a582b2d9cc4d8654ca6dc216"
+ },
+ {
+  "path": "oracle/evidence/deep-552/witness_n39_N45.edges",
+  "sha256": "1063d2af65822b38ee2d869e020014236e14e37cd89228feabc3c7690263801e"
+ }
+]

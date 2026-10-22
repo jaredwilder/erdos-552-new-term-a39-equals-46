@@ -1,0 +1,65 @@
+"""Pure-python DIMACS encoder (no pysat) for Erdos #552 decision instances, derived from oracle/dmsl/ramsey_c4_star.py.
+Instance (N, n): exists C4-free graph on N vertices with min degree k = N - n  (<=> R(C4,K_{1,n}) > N).
+Symmetry breaking (all sound, by relabelling):
+  S1 vertex 0 has MAXIMUM degree D (one instance per D); all degrees in [k, D]; N(0) = {1..D}.
+  Counting lemma: a vertex u outside N[0] shares <=1 neighbour with 0, so has <=1 neighbour in N(0);
+     a vertex in N(0) has <=1 neighbour inside N(0) (else C4 through 0). Hence each i in N(0) has >= k-2
+     neighbours outside N[0], all disjoint: D*(k-2) <= N-1-D, else the D-case is empty (no SAT call needed).
+     Finer: sum_i outdeg(i) >= D*(k-1) - 2m <= N-1-D, m = #edges inside N(0)  => m >= ceil((D*(k-1)-(N-1-D))/2).
+  S2 edges inside N(0) form a matching on pairs (1,2),(3,4),...; pair t+1 used => pair t used.
+  S3 vertex i in N(0) gets the block of k-2 outside vertices D+1+(i-1)(k-2) ... (relabel outside vertices).
+usage: python enc552.py N n D out.cnf"""
+import itertools, sys
+N, n, D, out = int(sys.argv[1]), int(sys.argv[2]), int(sys.argv[3]), sys.argv[4]
+k = N - n
+pairs0 = D // 2
+_mmin = -(-(D*(k-1) - (N-1-D)) // 2)
+if _mmin > pairs0: print("EMPTY by counting (m >= %d > %d)" % (_mmin, pairs0)); sys.exit(3)
+if D * (k - 2) > N - 1 - D: print("EMPTY by counting: D(k-2)=%d > N-1-D=%d" % (D*(k-2), N-1-D)); sys.exit(3)
+if N * k % 2 and D == k: print("EMPTY by parity: k-regular on odd*odd"); sys.exit(3)
+nv = 0
+def new():
+    global nv; nv += 1; return nv
+e = {}
+for i, j in itertools.combinations(range(N), 2): e[(i, j)] = new()
+E = lambda a, b: e[(min(a, b), max(a, b))]
+cl = []
+for a, b in itertools.combinations(range(N), 2):
+    for c, d in itertools.combinations([x for x in range(N) if x not in (a, b)], 2):
+        cl.append([-E(a, c), -E(c, b), -E(a, d), -E(d, b)])
+def atmost(lits, r):               # Sinz sequential counter: sum(lits) <= r
+    m = len(lits)
+    if r >= m: return
+    if r == 0:
+        for l in lits: cl.append([-l])
+        return
+    s = [[new() for _ in range(r)] for _ in range(m - 1)]
+    cl.append([-lits[0], s[0][0]])
+    for j in range(1, r): cl.append([-s[0][j]])
+    for i in range(1, m - 1):
+        cl.append([-lits[i], s[i][0]]); cl.append([-s[i-1][0], s[i][0]])
+        for j in range(1, r):
+            cl.append([-lits[i], -s[i-1][j-1], s[i][j]]); cl.append([-s[i-1][j], s[i][j]])
+        cl.append([-lits[i], -s[i-1][r-1]])
+    cl.append([-lits[m-1], -s[m-2][r-1]])
+for v in range(N):
+    lits = [E(v, u) for u in range(N) if u != v]
+    atmost(lits, D)                                   # max degree D
+    atmost([-l for l in lits], (N - 1) - k)           # min degree k
+for j in range(1, N):                                 # S1
+    cl.append([E(0, j)] if j <= D else [-E(0, j)])
+pairs = [(2*t+1, 2*t+2) for t in range(D // 2)]       # S2
+for i, j in itertools.combinations(range(1, D + 1), 2):
+    if (i, j) not in pairs: cl.append([-E(i, j)])
+for t in range(1, len(pairs)): cl.append([-E(*pairs[t]), E(*pairs[t-1])])
+mmin = -(-(D*(k-1) - (N-1-D)) // 2)
+if mmin > len(pairs): print("EMPTY by counting (m >= %d > %d)" % (mmin, len(pairs))); sys.exit(3)
+for t in range(max(mmin, 0)): cl.append([E(*pairs[t])])   # redundant, implied by counting lemma + S2
+b = k - 2
+if D * b > N - 1 - D: print("EMPTY by counting: D(k-2)=%d > N-1-D=%d" % (D*b, N-1-D)); sys.exit(3)
+for i in range(1, D + 1):                             # S3
+    for t in range(b): cl.append([E(i, D + 1 + (i-1)*b + t)])
+with open(out, "w") as f:
+    f.write("p cnf %d %d\n" % (nv, len(cl)))
+    for c in cl: f.write(" ".join(map(str, c)) + " 0\n")
+print("N=%d n=%d k=%d D=%d vars=%d clauses=%d mmin=%d" % (N, n, k, D, nv, len(cl), mmin))

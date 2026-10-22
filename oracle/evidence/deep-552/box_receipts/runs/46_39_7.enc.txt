@@ -1,0 +1,1 @@
+N=46 n=39 k=7 D=7 vars=92115 clauses=1163350 mmin=2

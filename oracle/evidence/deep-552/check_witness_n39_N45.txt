@@ -1,0 +1,2 @@
+N=45 edges=145 mindeg=6 max_common_nbrs=1 max_complement_deg=38 (need <= 38)
+VALID

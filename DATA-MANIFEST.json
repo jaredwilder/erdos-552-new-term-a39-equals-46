@@ -1,0 +1,7 @@
+{
+ "name": "erdos552-a39-vault",
+ "notes": "Jared Wilder's Erdos #552 result (2026-10-14): a(39) = R(C4, K_{1,39}) = 46 (OEIS A006672), the first term past n = 38. Lower bound: 45-vertex witness checked in Python and in the Lean kernel. Upper bound: Lean counting lemma + Lean cover of 320 cubes + 320/320 UNSAT cubes DRAT-checked. No patient data. No file over 50 MB exists in the source folder; the DRAT proofs stayed on the box and are fingerprinted in box_receipts/receipts_sha256.txt.",
+ "files": 0,
+ "total_bytes": 0,
+ "inputs": []
+}

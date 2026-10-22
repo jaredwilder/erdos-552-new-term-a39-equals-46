@@ -1,0 +1,1 @@
+m=2 free_outside=0 N=46 n=39 k=7 D=7 vars=92115 clauses=1163354 mmin=2

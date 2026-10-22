@@ -1,0 +1,7 @@
+{"id": "erdos552-a39",
+ "statement": "a(39) = R(C4, K_{1,39}) (OEIS A006672): least N such that every graph on N vertices contains C4 or its complement contains K_{1,39}. Decide: does a C4-free graph on 46 vertices with minimum degree >= 7 exist? (No => a(39)=46 given the 45-vertex witness; Yes => a(39)=47 by Parsons.)",
+ "definition_source": "OEIS A006672; Parsons 1975 bound; Boza arXiv:2409.12770",
+ "asked_question": "I JUST WANNA TRY TO GO DEEP WITH *1* ERDOS PROBLEM ... SOMETHING REAL -- settle a(39) of A006672",
+ "narrower_than_asked": false,
+ "proxy_reason": "",
+ "novel_if": "a(39) value with UNSAT/DRAT certificate + checked witness is new if not already in OEIS/Boza; restates nothing if Boza already lists a(39)."}

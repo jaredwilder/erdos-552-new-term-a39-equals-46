@@ -1,0 +1,188 @@
+Exact values and bounds for Ramsey numbers ofC 4 versus a star
+graph
+Luis Boza
+Departamento de Matem´ atica Aplicada I, Universidad de Sevilla, Spain
+boza@us.es
+Resumen
+We study Ramsey numbers of the formR(C 4, K1,n). We determine the eight previously unknown
+values ofR(C 4, K1,n) forn≤38. In particular, we show thatR(C 4, K1,27) = 33 andR(C 4, K1,n) =
+n+7 for 28≤n≤33 and forn= 37. We also establish new general inequalities relating different values
+of this function. Specifically, ifm≡2 (m´ od 6) withm≥8, thenR(C 4, K1,m2+3)≤m 2 +m+ 4, and
+for all positive integersaandb, eitherR(C 4, K1,a)≥a+borR(C 4, K1,a+b)≤a+2b. As consequences,
+we obtain the functional inequalitiesf(2n−f(n) + 1)≥nandf(f(n) + 1)≤2f(n)−n+ 2, where
+f(n) =R(C 4, K1,n).
+1. Preliminaries
+LetGandHbe two graphs. The notationG⊉Hmeans thatHis not isomorphic to a subgraph of
+G. The complement ofGis denoted by G. ∆(G) andδ(G) represent the maximum and minimum degrees
+ofG, respectively. The number of edges inGis denoted bye(G), andV(G) represents its vertex set. If
+A⊆V(G), thenG[A] refers to the subgraph ofGinduced byA. For anyv∈V(G), the degree ofvinG
+is denoted byd G(v).
+We will use the following notation from [11]:K k is a complete graph onkvertices, the graphkGis
+formed bykdisjoint copies ofG,G∪Hstands for vertex disjoint union of graphs, and the join graph
+G+His obtained by adding all of the edges between vertices ofGandHtoG∪H.C k is a cycle onk
+vertices,K 1,k =K 1 +kK 1 is a star onk+ 1 vertices, andW k =K 1 +C k−1 is a wheel onkvertices.
+The Ramsey numberR(H 1, H2) is the smallest integerNsuch that for every graphGwithNvertices,
+eitherG⊇H 1 or G⊇H 2.
+Several works in the literature have studiedR(C 4, K1,n) andR(C 4, Wn). Both values are equivalent
+forn≥6 [18]. Consequently, all results proven forR(C 4, K1,n) also apply toR(C 4, Wn).
+For simplicity, letf(n) :=R(C 4, K1,n).
+Note that for a graph Gto avoidK 1,n is equivalent to having ∆(G)≤n−1. Hence,f(n) is the smallest
+integerNsuch that there is no graphGwithNvertices whereG⊉C 4 andδ(G) =N−1−∆( G)≥N−n.
+The following lemmas will be used to prove the main results:
+Lemma 1[3]f(n−1)≥f(n)−2.
+Lemma 2[9] Forn, m≥2,f(n)≤n+⌈ √n⌉+ 1andf(m 2 + 1)≤m 2 +m+ 2.
+1
+arXiv:2409.12770v2  [math.CO]  12 Jun 2026
+This last lemma can be expressed as:
+Corollary 3Forn≥2,f(n)≤n+⌈ √n−1⌉+ 1.
+In Section 2, we prove the following results:
+Ifm≡2 (m´ od 6) andm≥8, thenf(m 2 + 3)≤m 2 +m+ 4.
+f(a)≥a+borf(a+b)≤a+2b. As consequences, we obtainf(2n−f(n)+1)≥nandf(f(n)+1)≤
+2f(n)−n+ 2.
+These results will be used in Section 3 to obtain exact values and bounds onf(n) for smalln.
+2. General Results
+The main results of this section are:
+Theorem 4Letm≡2 (mod6)withm≥8. Thenf(m 2 + 3)≤m 2 +m+ 4.
+Proof.Suppose there exists a graphGwithm 2 +m+ 4 vertices such thatG⊉C 4 andG⊉K 1,m2+3.
+Thenδ(G)≥m+ 1.
+Fix a vertexv∈V(G). SinceG⊉C 4, every vertex ofN G(v) is adjacent to at most one other vertex
+ofN G(v); otherwise two such neighbours together withvwould form a copy ofC 4. Moreover, if a vertex
+w∈V(G)\(N G(v)∪ {v}) were adjacent to two vertices ofN G(v), thenv,w, and these two vertices would
+also form aC 4. Hence every vertex ofN G(v) is adjacent to at leastd G(v)−2 vertices outsideN G(v)∪ {v}.
+Ifd G(v)≥m+ 2, then there are at least (m+ 2)(m−1) edges joiningN G(v) toV(G)\(N G(v)∪ {v}).
+Since|V(G)\(N G(v)∪{v})| ≤m 2+m+4−1−(m+2)<(m+2)(m−1), some vertex outsideN G(v)∪{v}
+must be adjacent to at least two vertices ofN G(v), a contradiction. Therefored G(v)≤m+ 1.
+Sinceδ(G)≥m+ 1, it follows that every vertex ofGhas degree exactlym+ 1.
+For eachv∈V(G), lett v denote the number of edges with both endpoints inN G(v).t v is the number
+of triangles to whichvbelongs, and the total number of triangles inGis ( P
+v∈V(G) tv)/3.
+Clearly, there are 2t v vertices inN G(v) adjacent tom−1 vertices inN G(v) andm+ 1−2t v vertices
+inN G(v) adjacent tomvertices inN G(v).
+Since 0≤t v ≤ ⌊(m+ 1)/2⌋=m/2, and each vertex inN G(v) is adjacent to at most one other vertex
+inN G(v), the number of edges with one endpoint inN G(v) and the other inN G(v) is 2t v(m−1) + (m+
+1−2t v)m. Since|N G(v)|=m 2 + 2, it follows that 2t v(m−1) + (m+ 1−2t v)m≤m 2 + 2 and hence
+tv ≥m/2−1.
+Assuming thatt v =m/2 for everyv∈V(G), the number of triangles inGwould be
+P
+v∈V(G) tv
+
+/3 =
+m(m2 +m+ 4)/6.Sincem≡2 (mod 6), leta= (m−2)/6, which is an integer. The total number of
+triangles then becomes 36a 3 + 42a2 + 20a+ 10/3, which is not an integer, leading to a contradiction.
+Therefore, there must exist a vertexv 0 ∈V(G) such thatt v0 =m/2−1.
+LetF=G[V(G)\(N G(v0)∪ {v 0})], so|V(F)|=m 2 + 2. Letu 1, . . . , um+1 be the vertices inN G(v0),
+withu 2i−1 adjacent tou 2i for 1≤i≤m/2−1. DefineA j =N G(uj)∩V(F) for 1≤j≤m+ 1. Then,
+2
+|Aj|=m−1 for 1≤j≤m−2 and|A j|=mform−1≤j≤m+ 1. SinceG⊉C 4, ifi̸=j, then
+Ai ∩A j =∅. Thus| Sm+1
+i=1 Ai|= Pm+1
+i=1 |Ai|= (m−2)(m−1) + 3m=m 2 + 2, implyingSm+1
+i=1 Ai =V(F).
+Since|A 1|=m−1 is odd andδ(F[A 1])≤1, there existsw 1 ∈A 1 that is not adjacent to any other
+vertex inA 1. Ifw 1 is adjacent to two vertices inA i, for somei, those two vertices together withw 1 and
+ui would form aC 4, leading tow 1 being adjacent to at most one vertex inA i.
+Ifw 1 were adjacent to a vertex inA 2, then, sinceu 1 andu 2 are adjacent, aC 4 would be formed.
+Thus,w 1 is adjacent tou 1 and at most one vertex in eachA i with 3≤i≤m+ 1. Consequently,w 1 is
+adjacent to at mostmvertices inG, which leads to a contradiction and yields the desired result.
+Lemma 5For everyn∈Nand everymsuch thatn≤m≤f(n)−1, there exists a graphGwithm
+vertices such thatG⊉C 4 andδ(G) =m−n.
+Proof.LetGbe a graph withmvertices and the minimum possible number of edges among all graphs
+satisfyingG⊉C 4 andδ(G)≥m−n. Suppose thatδ(G)≥m−n+ 1. Letxbe an edge ofG. Then
+G−x⊉C 4, andδ(G−x)≥δ(G)−1≥m−n. This contradicts the minimality of the number of edges
+ofG. Therefore,δ(G) =m−n, which proves the result.
+Theorem 6f(a)≥a+borf(a+b)≤a+ 2b.
+Proof.Assume thatf(a+b)> a+ 2b. By Lemma 5, there exists a graphGwitha+ 2bvertices such
+thatG⊉C 4 and G⊉K 1,a+b andδ(G) =b. Henceδ(G)≥b. Letv 0 ∈V(G) withd G(v0) =band define
+F=G[N G(v0)].
+The graphFhasa+b−1 vertices and satisfiesF⊉C 4. If there existed a vertexw∈V(F)
+adjacent inGto two vertices inN G(v0), then these three vertices together withv 0 would form aC 4, a
+contradiction. Therefore, for everyw∈V(F) we haved F (w)≥d G(w)−1≥b−1, and consequently
+dF (w) = (a+b−1)−1−d F (w)≤a−1. Thus ∆( F)≤a−1, and therefore F⊉K 1,a. Since|V(F)|=a+b−1
+andF⊉C 4, it follows thatf(a)≥a+b.
+Corollary 7f(2n+ 1−f(n))≥n.
+Proof.Leta= 2n−f(n)+1 andb=f(n)−n−1. Thenf(a+b) =a+2b+1, and hencef(a)≥a+b=n.
+This completes the proof.
+Corollary 8f(f(n) + 1)≤2f(n)−n+ 2.
+Proof.Leta=nandb=f(n)−n+ 1. Thenf(a) =a+b−1, and hencef(f(n) + 1) =f(a+b)≤
+a+ 2b= 2f(n)−n+ 2. This completes the proof.
+3. Small values
+In this section, we present the new exact values or bounds off(n) for small values ofn, marked with
+an asterisk (*) in the following tables.
+n 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24
+f(n) 4 4 6 7 8 9 11 12 13 14 16 17 18 19 20 21 22 23 24 25 27 28 29 30
+Ref. [2] [4] [9] [6] [13] [9] [13] [5] [18] [9] [18] [14] [10] [12] [10] [15]
+3
+n 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45
+f(n) 31 32 33 35 36 37 38 39 40 41 42 43 44 45 /46 47 49 /50 51 /52 53
+Ref. [9] ∗ [14] [14] [14] ∗ [16] [14] [16] [9] [14] [9] [17]
+n 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63
+f(n) /54 55 56 57 58 59/60 60/61 61/62 62/63 64 /65 66 67 68 69 70 71 72
+Ref. [8] [14] [17] [9] ∗/[9] [3]/[9] [15] [9] [15]
+n 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82
+f(n) 73 74 75 76 77 78/ 79 80/81 81/82 83 84 85 86 87 88 89 90 91 92
+Ref. [9] [15] [16] ∗ [16] ∗ [16] ∗/[9] [3]/[9] [15] [9]
+Given the equivalence betweenf(n) andR(C 4, Wn), some references in the previous tables pertain to
+bounds or exact values ofR(C 4, Wn).
+Forn∈J={34,35,36,37,38,39,43}, letH n denote the House of Graphs graph with identifier 53036,
+56941, 56942, 56943, 56944, 56945, and 52632, respectively [7]. The following results were computationally
+verified:
+Lemma 9H n ⊉C 4, forn∈J. Additionally,∆( H34) = 27,∆( H35) = 28,∆( H36) = 29,∆( H37) = 30,
+∆(H38) = 31,∆( H39) = 32and∆( H43) = 36.
+We now present the main result of this section:
+Theorem 10f(27) = 33,f(28) = 35,f(29) = 36,f(30) = 37,f(31) = 38,f(32) = 39,f(33) = 40,
+f(37) = 44, andf(67) = 76.
+Proof.By Lemma 9, we havef(28)≥35,f(29)≥36,f(30)≥37,f(31)≥38,f(32)≥39,f(33)≥40,
+andf(37)≥44. Additionally, by Lemma 1,f(27)≥f(28)−2≥33.
+Suppose there exists a graphGwith 33 vertices such thatG⊉C 4 and G⊉K 1,27. Then, for everyv∈
+V(G), we haved G(v)≤26, implyingd G(v) = 33−1−d G(v)≥6. Consequently, 2e(G) = P
+v∈V(G) dG(v)≥
+198. This leads to a contradiction, as the maximum number of edges in a graph with 33 vertices that
+does not containC 4 is 96 [1]. Therefore,f(27) = 33.
+For 28≤n≤33, we have⌈ √n⌉= 6, and by Corollary 3,f(n)≤n+ 7. Thus,f(28) = 35,f(29) = 36,
+f(30) = 37,f(31) = 38,f(32) = 39, andf(33) = 40.
+By Corollary 3,f(37)≤44, sof(37) = 44.
+According to [15],f(76) = 86, and by Corollary 7, 76≤f(153−f(76)) =f(67). By Theorem 4,
+f(67)≤76. Thereforef(67) = 76.
+The remaining bounds forf(n) for small values ofnare as follows:
+Proposition 11f(51)≥59,f(52)≥60,f(53)≥61,f(69)≥78, andf(71)≥80.
+Proof.If 58≤n≤61, then by [15],f(n) =n+ 9. Hence, by Corollary 7,n≤f(2n+ 1−f(n)) =
+f(n−8). Thus,f(51)≥59,f(52)≥60, andf(53)≥61.
+If 77≤n≤80, then by [15],f(n) =n+ 10. Hence, by Corollary 7,n≤f(2n+ 1−f(n)) =f(n−9).
+Thus,f(69)≥78 andf(71)≥80.
+Remark 12Based on the previous results, if 3≤n≤39, thenf(n)≥f(n−1) + 1, and if 2≤n≤82,
+thenf(n)≥n+⌈ √n⌉. No counterexamples to these inequalities are known for larger values ofn.
+4
+Referencias
+[1] N. Afzaly and B. McKay. https://users.cecs.anu.edu.au/∼bdm/data/extremal.html.
+[2] V. Chv´ atal and F. Harary. Generalized Ramsey Theory for Graphs, III. Small Off-Diagonal Numbers.
+Pacific Journal of Mathematics, 41, 335-345, 1972.
+[3] Chen Guantao. A Result onC 4-Star Ramsey Numbers.Discrete Mathematics, 163, 243-246, 1997.
+[4] M. Clancy. Some Small Ramsey Numbers.Journal of Graph Theory, 1, 89-91, 1977.
+[5] J. Dybizba´ nski and T. Dzido. On Some Ramsey Numbers for Quadrilaterals.Electronic Journal of
+Combinatorics, 18(1), #P154, 12 pages, 2011.
+[6] R.J. Faudree, C.C. Rousseau and R.H. Schelp. Small Order Graph-Tree Ramsey Numbers.Discrete
+Mathematics, 72, 119-127, 1988.
+[7] J. Goedgebeur and G. Brinkmann. House of Graphs: a database of interesting graphs.Discrete
+Applied Mathematics, 161(1-2), 311-314, 2013,https://houseofgraphs.org.
+[8] E. Noviani and E.T. Baskoro. On the Ramsey Number of 4-Cycle versus Wheel.Indonesian Journal
+of Combinatorics, 1, 9-21, 2016.
+[9] T.D. Parsons. Ramsey Graphs and Block Designs, I.Transactions of the American Mathematical
+Society, 209, 33-44, 1975.
+[10] T.D. Parsons. Graphs from Projective Planes.Aequationes Mathematica, 14, 167-189, 1976.
+[11] S. Radziszowski. Small Ramsey Numbers.The Electronic Journal of Combinatorics, Dynamic
+Surveys 1, 2026.
+[12] Minhong Sun and Zehui Shao. Exact Values of Some Generalized Ramsey Numbers.Journal of
+Combinatorial Mathematics and Combinatorial Computing, 107, 277-283, 2018.
+[13] Kung-Kuen Tse. On the Ramsey Number of the Quadrilateral versus the Book and the Wheel.
+Australasian Journal of Combinatorics, 27, 163-167, 2003.
+[14] Wu Yali, Sun Yongqi and S.P. Radziszowski. Wheel and Star-Critical Ramsey Numbers for Quadri-
+lateral.Discrete Applied Mathematics, 186, 260-271, 2015.
+[15] Wu Yali, Sun Yongqi, Zhang Rui and S.P. Radziszowski. Ramsey Numbers ofC 4 versus Wheels and
+Stars.Graphs and Combinatorics, 31, 2437-2446, 2015.
+[16] Xuemei Zhang, Yaojun Chen and T.C. Edwin Cheng. Some Values of Ramsey Numbers forC 4
+versus Stars.Finite Fields and Their Applications, 45, 73-85, 2017.
+[17] Xuemei Zhang, Yaojun Chen and T.C. Edwin Cheng. Polarity Graphs and Ramsey Numbers for
+C4 versus Stars.Discrete Mathematics, 340, 655-660, 2017.
+[18] Yanbo Zhang, Hajo Broersma and Yaojun Chen. A Remark on Star-C 4 and Wheel-C 4 Ramsey
+Numbers. Electronic Journal of Graph Theory and Applications, 2, 110-114, 2014.
+5
