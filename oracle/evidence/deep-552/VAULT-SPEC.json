@@ -18,7 +18,10 @@
   "README.md": "oracle/evidence/deep-552/VAULT-README.md",
   "REPLAY-CERT.md": "oracle/evidence/deep-552/REPLAY-CERT.md"
  },
- "vault_dirs": {},
+ "vault_dirs": {
+  "tools": "oracle/tools/vault_pdf/tools",
+  ".github": "oracle/tools/vault_pdf/github"
+ },
  "remote": "https://github.com/jaredwilder/erdos552-a39-vault.git",
  "local": "C:/Users/jared/Local Sites/erdos552-a39-vault",
  "human_docs": [
@@ -28,5 +31,6 @@
   "README.md"
  ],
  "figure_sources": [],
- "superseded": []
+ "superseded": [],
+ "pdf_workflow": "export-research-pdfs.yml"
 }

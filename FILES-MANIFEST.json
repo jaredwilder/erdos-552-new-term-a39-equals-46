@@ -4,6 +4,10 @@
   "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
  },
  {
+  "path": ".github/workflows/export-research-pdfs.yml",
+  "sha256": "06419129483f877cf4a0fb59767c5b1b77e963a64a7c85439250d0c204cff275"
+ },
+ {
   "path": "DATA-MANIFEST.json",
   "sha256": "5a573d87228477eee526bac0d49a214ae87d8b0e813a7b6239106f0b467e8a9d"
  },
@@ -17,7 +21,7 @@
  },
  {
   "path": "oracle/evidence/deep-552/VAULT-SPEC.json",
-  "sha256": "ffaff9df1180eff3c6c417eef2d945b848782add5082d855b2b77250bd185ade"
+  "sha256": "d95b68288150f5d6e03fb7e09af19e1deae9fff14f0d89c439481f98a715e318"
  },
  {
   "path": "oracle/evidence/deep-552/box_receipts/cubes/c000.check",
@@ -2934,5 +2938,9 @@
  {
   "path": "oracle/evidence/deep-552/witness_n39_N45.edges",
   "sha256": "1063d2af65822b38ee2d869e020014236e14e37cd89228feabc3c7690263801e"
+ },
+ {
+  "path": "tools/export_human_docs_pdf.py",
+  "sha256": "d9c45b942d9d91213291fcc0583a0ee9a6fd3aeb945b2039f57c8b0fe31a4c4a"
  }
 ]
