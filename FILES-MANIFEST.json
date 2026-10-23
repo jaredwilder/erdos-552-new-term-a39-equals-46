@@ -20,6 +20,14 @@
   "sha256": "02019e219b9518ec08641907203482aeba4a4b466d5d509047bb99e8eb4dc3b3"
  },
  {
+  "path": "REPLAY-REPORT.md",
+  "sha256": "2bdb7b307328f2cd2819a1a5a4a5185fc7fb08285deed8202470dcf5f92c8a4f"
+ },
+ {
+  "path": "oracle/evidence/deep-552/REPLAY-CACHE.json",
+  "sha256": "3f06d00cb9562de8d1c2070db39c112133ac07250ed620792723117e5953bd0f"
+ },
+ {
   "path": "oracle/evidence/deep-552/VAULT-SPEC.json",
   "sha256": "d95b68288150f5d6e03fb7e09af19e1deae9fff14f0d89c439481f98a715e318"
  },
