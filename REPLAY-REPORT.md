@@ -1,6 +1,6 @@
 # Replay report
 
-Vault erdos552-a39-vault, replayed 2026-11-02 09:47 by oracle/tools/vault_replay.py (each round re-run from its recorded command; judge = replay_regen.judge).
+Vault erdos552-a39-vault, replayed 2026-11-12 12:18 by oracle/tools/vault_replay.py (each round re-run from its recorded command; judge = replay_regen.judge).
 
 | round | verdict | detail |
 |---|---|---|

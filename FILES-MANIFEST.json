@@ -4,6 +4,10 @@
   "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
  },
  {
+  "path": ".github/workflows/adaptive-controller-ci.yml",
+  "sha256": "effe39744ea6f084fb2a9677572fc5fe8a019d25bb39eb1e6f64d89b6ebd2745"
+ },
+ {
   "path": ".github/workflows/export-research-pdfs.yml",
   "sha256": "06419129483f877cf4a0fb59767c5b1b77e963a64a7c85439250d0c204cff275"
  },
@@ -21,7 +25,7 @@
  },
  {
   "path": "REPLAY-REPORT.md",
-  "sha256": "940fffee6fe6f70141746e6c59b9bc8232bb0907559ea8f9ee7fab9cfb63712b"
+  "sha256": "54fc931da77dcf1b1578e950110e8e3df2b026ca926d543949c757931e2e5854"
  },
  {
   "path": "oracle/evidence/deep-552/REPLAY-CACHE.json",
