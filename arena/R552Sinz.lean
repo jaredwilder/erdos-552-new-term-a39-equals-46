@@ -1,6 +1,9 @@
 import Mathlib.Order.Monotone.Basic
 import Mathlib.Data.Nat.Basic
 import Lean.Elab.Tactic.Omega
+import Std.Sat.CNF.Basic
+import Mathlib.Data.List.Basic
+import Mathlib.Tactic.Tauto
 
 /-! The sequential cardinality-counter clauses in the archived enc552e.py.
 Indices are zero based, x i means that literal i is true, and s i j is the
@@ -165,3 +168,77 @@ theorem counter_iff (x : ℕ → Bool) (m r : ℕ) (hr : 0 < r) (hm : r < m) :
 end R552Sinz
 #print axioms R552Sinz.encoder_extension
 #print axioms R552Sinz.counter_iff
+
+namespace R552Sinz
+open Std.Sat
+inductive Var where
+  | input (i : ℕ)
+  | aux (i j : ℕ)
+  deriving DecidableEq
+open Var
+
+def lit (i : ℕ) (b : Bool) : Literal Var := (input i,b)
+def auxLit (i j : ℕ) (b : Bool) : Literal Var := (aux i j,b)
+
+/-- A typed, executable representation of precisely the nontrivial clause families
+in `atmost` (ordered as in the archived Python loop). -/
+def counterClauses (m r : ℕ) : List (CNF.Clause Var) :=
+  [[lit 0 false, auxLit 0 0 true]] ++
+  ((List.range (r-1)).map fun j => [auxLit 0 (j+1) false]) ++
+  ((List.range (m-2)).flatMap fun t =>
+    let i := t+1
+    [[lit i false, auxLit i 0 true], [auxLit t 0 false, auxLit i 0 true]] ++
+    ((List.range (r-1)).flatMap fun u =>
+      let j := u+1
+      [[lit i false, auxLit t u false, auxLit i j true],
+       [auxLit t j false, auxLit i j true]]) ++
+    [[lit i false, auxLit t (r-1) false]]) ++
+  [[lit (m-1) false, auxLit (m-2) (r-1) false]]
+
+def counterCNF (m r : ℕ) : CNF Var := ⟨(counterClauses m r).toArray⟩
+
+def assignment (x : ℕ → Bool) : Var → Bool
+  | input i => x i
+  | aux i j => decide (j+1 ≤ prefixCount x (i+1))
+
+lemma counter_clause_eval (x : ℕ → Bool) (m r : ℕ) (hr : 0 < r) (hm : r < m)
+    (h : prefixCount x m ≤ r) :
+    ∀ c ∈ counterClauses m r, CNF.Clause.eval (assignment x) c = true := by
+  intro c hc
+  simp only [counterClauses, List.mem_append, List.mem_cons, List.not_mem_nil, or_false,
+    List.mem_map, List.mem_range, List.mem_flatMap] at hc
+  rcases hc with ((hfirst | ⟨j,hj,hrj⟩) | ⟨t,ht,hinner⟩) | hlast
+  · subst c
+    cases hx : x 0 <;> simp [lit, auxLit, assignment, CNF.Clause.eval, prefixCount, hx]
+  · subst c
+    cases hx : x 0 <;> simp [auxLit, assignment, CNF.Clause.eval, prefixCount, hx] <;> omega
+  · have he : prefixCount x (t+1+1) = prefixCount x (t+1) + (if x (t+1) then 1 else 0) := rfl
+    have hle := prefix_mono x (show t+1+1 ≤ m by omega)
+    rcases hinner with ((hrow | hrow) | ⟨u,hu,hstep | hstep⟩) | hover
+    · subst c
+      cases hx : x (t+1) <;> simp [lit, auxLit, assignment, CNF.Clause.eval, he, hx]
+    · subst c
+      cases hx : x (t+1) <;> simp [auxLit, assignment, CNF.Clause.eval, he, hx] <;> omega
+    · subst c
+      cases hx : x (t+1) <;> simp [lit, auxLit, assignment, CNF.Clause.eval, he, hx] <;> omega
+    · subst c
+      cases hx : x (t+1) <;> simp [auxLit, assignment, CNF.Clause.eval, he, hx] <;> omega
+    · subst c
+      rw [he] at hle
+      cases hx : x (t+1) <;> simp [lit, auxLit, assignment, CNF.Clause.eval, hx] at hle ⊢ <;> omega
+  · subst c
+    simp [lit, auxLit, assignment, CNF.Clause.eval]
+    have hi : m-2+1 = m-1 := by omega
+    have he : m-1+1 = m := by omega
+    rw [hi]
+    have hh := h
+    rw [← he, prefixCount] at hh
+    cases hx : x (m-1) <;> simp [hx] at hh ⊢ <;> omega
+
+theorem counterCNF_sat (x : ℕ → Bool) (m r : ℕ) (hr : 0 < r) (hm : r < m)
+    (h : prefixCount x m ≤ r) : (counterCNF m r).Sat (assignment x) := by
+  simp only [CNF.Sat, CNF.eval, counterCNF, Array.all_eq_true_iff_forall_mem]
+  intro c hc
+  exact counter_clause_eval x m r hr hm h c (by simpa using hc)
+end R552Sinz
+#print axioms R552Sinz.counterCNF_sat

@@ -1,17 +1,17 @@
-/root/work/math-vault/r552/arena/R552Sinz.lean:33:57: warning: Variable name `hm` is not explicitly referenced.
+/root/work/math-vault/r552/arena/R552Sinz.lean:36:57: warning: Variable name `hm` is not explicitly referenced.
 
 Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
   [apply] _hm
 
 Note: This linter can be disabled with `set_option linter.unusedVariables false`
-/root/work/math-vault/r552/arena/R552Sinz.lean:141:14: warning: This simp argument is unused:
+/root/work/math-vault/r552/arena/R552Sinz.lean:144:14: warning: This simp argument is unused:
   hx
 
 Hint: Omit it from the simp argument list.
   [apply] simp [hb]
 
 Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
-/root/work/math-vault/r552/arena/R552Sinz.lean:142:19: warning: This simp argument is unused:
+/root/work/math-vault/r552/arena/R552Sinz.lean:145:19: warning: This simp argument is unused:
   hx
 
 Hint: Omit it from the simp argument list.
@@ -20,3 +20,31 @@ Hint: Omit it from the simp argument list.
 Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
 'R552Sinz.encoder_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
 'R552Sinz.counter_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+/root/work/math-vault/r552/arena/R552Sinz.lean:214:87: warning: Unused tactic linter: `omega` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/root/work/math-vault/r552/arena/R552Sinz.lean:221:84: warning: Unused tactic linter: `omega` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/root/work/math-vault/r552/arena/R552Sinz.lean:223:89: warning: Unused tactic linter: `omega` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/root/work/math-vault/r552/arena/R552Sinz.lean:214:87: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/root/work/math-vault/r552/arena/R552Sinz.lean:221:84: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/root/work/math-vault/r552/arena/R552Sinz.lean:223:89: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/root/work/math-vault/r552/arena/R552Sinz.lean:225:80: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/root/work/math-vault/r552/arena/R552Sinz.lean:228:90: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/root/work/math-vault/r552/arena/R552Sinz.lean:236:45: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'R552Sinz.counterCNF_sat' depends on axioms: [propext, Classical.choice, Quot.sound]
