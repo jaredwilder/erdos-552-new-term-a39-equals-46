@@ -1,0 +1,4 @@
+'R552Lower.ramsey_lower_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R552Lower.no_ramsey_at_45' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R552Lower.no_ramsey_below_46' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R552Lower.ramsey_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
