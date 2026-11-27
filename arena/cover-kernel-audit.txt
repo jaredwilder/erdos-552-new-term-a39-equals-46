@@ -1,0 +1,4 @@
+Lean 4.33.1 / Formal Conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Cold replay job c63616c10b: exit 0
+'R552Cover.count_admissible' does not depend on any axioms
+'R552Cover.cover' does not depend on any axioms
