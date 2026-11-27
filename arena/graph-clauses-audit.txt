@@ -1,0 +1,35 @@
+/root/work/math-vault/r552/arena/R552GraphClauses.lean:75:21: warning: This simp argument is unused:
+  hh
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'R552GraphClauses.c4_sat' depends on axioms: [propext]
+'R552GraphClauses.triangle_sat' depends on axioms: [propext]
+'R552GraphClauses.triFlag_sat' depends on axioms: [propext, Quot.sound]
+'R552GraphClauses.unit_sat' depends on axioms: [propext, Quot.sound]
+/root/work/math-vault/r552/arena/R552GraphClauses.lean:128:29: warning: This simp argument is unused:
+  Nat.min_eq_left hac
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.min_eq_left hab, Nat.min_eq_left hbc, Nat.max_eq_right hab, Nat.max_eq_right hbc,
+    Nat.max_eq_right hac]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/root/work/math-vault/r552/arena/R552GraphClauses.lean:149:10: warning: This simp argument is unused:
+  Nat.max_eq_left hca
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.min_eq_right hba, Nat.min_eq_right hcb, Nat.max_eq_left hba, Nat.min_eq_right hca,
+    Nat.max_eq_left hcb]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/root/work/math-vault/r552/arena/R552GraphClauses.lean:165:6: warning: This simp argument is unused:
+  triangle_swap12 adj hs
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [I, graphAssignment, Nat.min_eq_right hba, Nat.max_eq_left hba, others_comm n b a]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'R552GraphClauses.graph_triangle_clauses' depends on axioms: [propext, Quot.sound]
