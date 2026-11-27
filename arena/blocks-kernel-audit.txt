@@ -1,0 +1,21 @@
+'R552Count.counting_lemma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R552Count.matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+/root/work/math-vault/r552/arena/R552BlocksCanonical.lean:300:49: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+/root/work/math-vault/r552/arena/R552BlocksCanonical.lean:300:67: warning: This simp argument is unused:
+  mem_filter
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [coe_filter, mem_univ, true_and, Set.mem_setOf_eq] at hi hj
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/root/work/math-vault/r552/arena/R552BlocksCanonical.lean:334:37: warning: Variable name `hreg` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hreg
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'R552Count.tri_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R552Count.block_structure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R552Count.block_matching_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R552Count.block_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R552Count.free_vertex' depends on axioms: [propext, Classical.choice, Quot.sound]
