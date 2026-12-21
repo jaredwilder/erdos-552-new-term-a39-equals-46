@@ -14,7 +14,8 @@ through n = 38; Boza's table (line 116 of `boza_2409.12770.txt`) leaves n = 39 a
 certificates in July 2026, before this work. [zach7036/c4-star-ramsey](https://github.com/zach7036/c4-star-ramsey)
 posted it in August 2026, and [arhancanli/quantavane-erdos552](https://github.com/arhancanli/quantavane-erdos552) gave
 another proof in November 2026. The lower bound a(39) >= 46 was already published by Wu, Sun and Radziszowski in 2015.
-The proof here was found separately, with its own case split and a Lean-checked reduction, and confirms the value.
+Jared Wilder's proof here was found separately and confirms the value. Its own contributions are the case split into 320
+cubes, the Lean proofs of the counting lemma and of the cover, and the kernel-checked 45-vertex graph.
 
 ### Lower bound: a(39) > 45 (checked twice, one of them in the Lean kernel)
 
