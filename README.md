@@ -1,12 +1,20 @@
 # Erdős #552: a(39) = 46
 
-Discoverer: **Jared Wilder** (2026-10-14). Pure mathematics; no patient data of any kind.
+Author: **Jared Wilder** (2026-10-14). This is an independent proof of a value that was posted earlier: see [Credit](#credit). Pure mathematics; no patient data of any kind.
 
 ## The result
 
 **R(C4, K_{1,39}) = 46**, i.e. a(39) = 46 in OEIS A006672 (least N such that every graph on N vertices contains a
 4-cycle or its complement contains the star K_{1,39}). OEIS A006672 and Boza (arXiv:2409.12770) determine the values
-through n = 38; Boza's table (line 116 of `boza_2409.12770.txt`) leaves n = 39 at "/46". This is the first term past 38.
+through n = 38; Boza's table (line 116 of `boza_2409.12770.txt`) leaves n = 39 at "/46". This is the next term after 38.
+
+### Credit
+
+[suitedaces/ramsey-c4-star39](https://github.com/suitedaces/ramsey-c4-star39) posted R(C4, K_{1,39}) = 46 with
+certificates in July 2026, before this work. [zach7036/c4-star-ramsey](https://github.com/zach7036/c4-star-ramsey)
+posted it in August 2026, and [arhancanli/quantavane-erdos552](https://github.com/arhancanli/quantavane-erdos552) gave
+another proof in November 2026. The lower bound a(39) >= 46 was already published by Wu, Sun and Radziszowski in 2015.
+The proof here was found separately, with its own case split and a Lean-checked reduction, and confirms the value.
 
 ### Lower bound: a(39) > 45 (checked twice, one of them in the Lean kernel)
 
